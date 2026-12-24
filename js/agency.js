@@ -8,11 +8,22 @@
   'use strict';
 
   const root = document.documentElement;
+  const siteHeader = document.querySelector('.site-header');
   const themeBtn = document.getElementById('themeToggle');
   const navLogo = document.getElementById('navLogo');
   const footerLogo = document.getElementById('footerLogo');
   const mobileBtn = document.getElementById('mobileToggle');
   const mobileDrawer = document.getElementById('mobileDrawer');
+
+  function updateNavLogo() {
+    if (!navLogo) return;
+    const isDark = root.getAttribute('data-theme') === 'dark';
+    const isScrolled = siteHeader ? siteHeader.classList.contains('is-scrolled') : true;
+    const useDarkBgLogo = isDark || !isScrolled;
+    navLogo.src = useDarkBgLogo
+      ? 'assets/logos/kads-logo-compact-dark.svg'
+      : 'assets/logos/kads-logo-compact-light.svg';
+  }
 
   /* ------------------------------------------------------------------------
      1. Dual-Mode Theme Switcher (persisted in localStorage)
@@ -20,11 +31,8 @@
   function applyTheme(theme) {
     root.setAttribute('data-theme', theme);
     const isDark = theme === 'dark';
-    const logoSrc = isDark
-      ? 'assets/logos/kads-logo-compact-dark.svg'
-      : 'assets/logos/kads-logo-compact-light.svg';
 
-    if (navLogo) navLogo.src = logoSrc;
+    updateNavLogo();
     if (footerLogo) footerLogo.src = 'assets/logos/kads-logo-compact-dark.svg';
 
     if (themeBtn) {
@@ -369,6 +377,13 @@
 
   function onScrollFrame() {
     const scrollTop = window.scrollY || document.documentElement.scrollTop;
+    if (siteHeader) {
+      const scrolled = scrollTop > 40;
+      if (siteHeader.classList.contains('is-scrolled') !== scrolled) {
+        siteHeader.classList.toggle('is-scrolled', scrolled);
+        updateNavLogo();
+      }
+    }
     const docHeight = document.documentElement.scrollHeight - window.innerHeight;
     if (scrollProgress && docHeight > 0) {
       const ratio = Math.min(1, Math.max(0, scrollTop / docHeight));

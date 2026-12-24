@@ -14,7 +14,7 @@
 
   --container-max: 1680px;
   --gutter: clamp(18px, 2.8vw, 44px);
-  --header-h: 76px;
+  --header-h: 96px;
 }
 
 /* Light Theme (Default — Architectural Gallery) */
@@ -159,15 +159,60 @@ button, input, textarea, select {
    Navigation Header
    ========================================================================== */
 .site-header {
-  position: sticky;
+  position: fixed;
   top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
   z-index: 100;
   height: var(--header-h);
-  background: color-mix(in srgb, var(--bg) 88%, transparent);
-  backdrop-filter: saturate(180%) blur(14px);
-  -webkit-backdrop-filter: saturate(180%) blur(14px);
-  border-bottom: 1px solid var(--rule);
-  transition: background-color 0.25s ease, border-color 0.25s ease;
+  background: transparent;
+  border-bottom: 1px solid transparent;
+  transition: background-color 0.3s var(--ease-out), border-color 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out), color 0.3s var(--ease-out);
+}
+
+.site-header.is-scrolled {
+  background: var(--bg-elevated);
+  border-bottom-color: var(--rule);
+  box-shadow: 0 1px 12px rgba(13, 17, 23, 0.06);
+}
+
+/* Light text/controls while transparent over dark hero */
+.site-header:not(.is-scrolled) .nav-links a {
+  color: rgba(245, 244, 240, 0.84);
+}
+.site-header:not(.is-scrolled) .nav-links a::after {
+  background: #F5F4F0;
+}
+.site-header:not(.is-scrolled) .nav-links a:hover,
+.site-header:not(.is-scrolled) .nav-links a[aria-current="true"] {
+  color: #FFFFFF;
+}
+.site-header:not(.is-scrolled) .nav-links a[aria-current="true"]::after {
+  background: #38BDF8;
+}
+.site-header:not(.is-scrolled) .theme-btn,
+.site-header:not(.is-scrolled) .mobile-toggle {
+  color: #F5F4F0;
+  border-color: rgba(245, 244, 240, 0.34);
+  background: transparent;
+}
+.site-header:not(.is-scrolled) .theme-btn:hover,
+.site-header:not(.is-scrolled) .mobile-toggle:hover {
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+  background: rgba(245, 244, 240, 0.12);
+}
+.site-header:not(.is-scrolled) .header-cta {
+  background: #F5F4F0;
+  color: #090C11;
+}
+.site-header:not(.is-scrolled) .header-cta:hover {
+  background: #FFFFFF;
+  opacity: 1;
+}
+.site-header:not(.is-scrolled) .scroll-progress {
+  opacity: 0;
 }
 
 .header-inner {
@@ -364,14 +409,14 @@ button, input, textarea, select {
    ========================================================================== */
 .hero {
   position: relative;
-  min-height: min(calc(100vh - var(--header-h)), 880px);
+  min-height: min(100vh, 920px);
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
   overflow: hidden;
   background: #090C11;
   color: #F5F4F0;
-  padding: clamp(56px, 8vw, 108px) 0 clamp(28px, 3.5vw, 44px);
+  padding: calc(var(--header-h) + clamp(36px, 6vw, 84px)) 0 clamp(28px, 3.5vw, 44px);
 }
 
 .hero-bg-img {
@@ -402,7 +447,7 @@ button, input, textarea, select {
       to top,
       rgba(6, 9, 14, 0.82) 0%,
       rgba(6, 9, 14, 0.16) 40%,
-      rgba(6, 9, 14, 0.22) 100%
+      rgba(6, 9, 14, 0.45) 100%
     );
 }
 
@@ -963,7 +1008,7 @@ button, input, textarea, select {
     to top,
     rgba(5, 7, 10, 0.90) 0%,
     rgba(5, 7, 10, 0.52) 48%,
-    rgba(5, 7, 10, 0.24) 100%
+    rgba(5, 7, 10, 0.44) 100%
   );
   pointer-events: none;
 }
@@ -971,7 +1016,7 @@ button, input, textarea, select {
   position: relative;
   z-index: 2;
   width: 100%;
-  padding: clamp(56px, 7vw, 96px) 0 clamp(40px, 5vw, 68px);
+  padding: calc(var(--header-h) + clamp(32px, 5vw, 72px)) 0 clamp(40px, 5vw, 68px);
 }
 .culture-eyebrow {
   display: inline-flex;
@@ -2217,7 +2262,7 @@ section[id] {
    ========================================================================== */
 .page-hero {
   position: relative;
-  padding: clamp(80px, 11vw, 136px) 0 clamp(56px, 7vw, 88px);
+  padding: calc(var(--header-h) + clamp(44px, 7vw, 96px)) 0 clamp(56px, 7vw, 88px);
   background: #090C11;
   color: #F5F4F0;
   overflow: hidden;
