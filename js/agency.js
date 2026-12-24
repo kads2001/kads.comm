@@ -672,8 +672,9 @@
     drawer.innerHTML = `
       <div class="enquiry-drawer-head">
         <div>
+          <span class="enquiry-drawer-eyebrow">Start a Project</span>
           <div id="quickEnquiryTitle" class="enquiry-drawer-title">Quick Enquiry</div>
-          <span class="enquiry-drawer-sub">We reply within 24 hours with clear next steps.</span>
+          <span class="enquiry-drawer-sub">Senior team review within 24 business hours.</span>
         </div>
         <button id="quickEnquiryClose" type="button" class="enquiry-drawer-close" aria-label="Close enquiry form">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
@@ -685,7 +686,7 @@
           <input id="eqWebsiteUrl" name="website_url" type="text" tabindex="-1" autocomplete="off">
         </div>
         <div class="form-field">
-          <label>Interested In</label>
+          <label>01. Interested In</label>
           <div class="enquiry-chip-row" role="group" aria-label="Select enquiry topic">
             <button type="button" class="enquiry-chip" aria-pressed="false">Marketing &amp; SEO</button>
             <button type="button" class="enquiry-chip" aria-pressed="false">Website / UI</button>
@@ -694,10 +695,25 @@
             <button type="button" class="enquiry-chip" aria-pressed="false">Brand Identity</button>
           </div>
         </div>
-        <div id="eqFieldName" class="form-field">
-          <label for="eqName">Your Name *</label>
-          <input id="eqName" type="text" placeholder="Full name" autocomplete="name" required>
-          <span class="form-error">Please enter your name.</span>
+        <div class="form-field">
+          <label>02. Estimated Budget (INR)</label>
+          <div class="enquiry-budget-row" role="group" aria-label="Select estimated budget">
+            <button type="button" class="enquiry-budget-chip" data-budget="₹40k – ₹1L" aria-pressed="false">&#8377;40k &ndash; &#8377;1L</button>
+            <button type="button" class="enquiry-budget-chip" data-budget="₹1L – ₹2.5L" aria-pressed="false">&#8377;1L &ndash; &#8377;2.5L</button>
+            <button type="button" class="enquiry-budget-chip" data-budget="₹2.5L – ₹5L" aria-pressed="false">&#8377;2.5L &ndash; &#8377;5L</button>
+            <button type="button" class="enquiry-budget-chip" data-budget="₹5L+" aria-pressed="false">&#8377;5L+</button>
+          </div>
+        </div>
+        <div class="enquiry-two-col">
+          <div id="eqFieldName" class="form-field">
+            <label for="eqName">Your Name *</label>
+            <input id="eqName" type="text" placeholder="Full name" autocomplete="name" required>
+            <span class="form-error">Please enter your name.</span>
+          </div>
+          <div class="form-field">
+            <label for="eqPhone">Phone / WhatsApp</label>
+            <input id="eqPhone" type="tel" placeholder="+91 ..." autocomplete="tel">
+          </div>
         </div>
         <div id="eqFieldEmail" class="form-field">
           <label for="eqEmail">Work Email *</label>
@@ -705,13 +721,26 @@
           <span class="form-error">Please enter a valid email address.</span>
         </div>
         <div id="eqFieldMsg" class="form-field">
-          <label for="eqMsg">Project Brief *</label>
+          <div class="label-row">
+            <label for="eqMsg">Project Brief *</label>
+            <span id="eqCharCounter" class="char-counter">0 / 10 min</span>
+          </div>
           <textarea id="eqMsg" placeholder="Tell us briefly what you want to build or grow..." required></textarea>
           <span class="form-error">Please add a short message (10+ characters).</span>
         </div>
         <button type="submit" class="btn btn-dark" style="width:100%;justify-content:center;">Send Enquiry &rarr;</button>
         <div id="quickEnquiryStatus" class="enquiry-status" role="status" aria-live="polite"></div>
       </form>
+      <div class="enquiry-drawer-foot">
+        <div class="enquiry-foot-text">
+          <strong>Prefer a quick chat?</strong>
+          <span>Direct response on WhatsApp</span>
+        </div>
+        <a class="enquiry-foot-wa" href="https://wa.me/?text=Hi%20KADS%20Digital%20Solutions%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c.02 4.54-3.68 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07s.88 2.4 1.01 2.56c.12.17 1.74 2.66 4.22 3.73.59.25 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.12-.22-.18-.47-.3z"/></svg>
+          WhatsApp
+        </a>
+      </div>
     `;
 
     document.body.appendChild(dock);
@@ -722,7 +751,32 @@
     const form = drawer.querySelector('#quickEnquiryForm');
     const status = drawer.querySelector('#quickEnquiryStatus');
     const chips = Array.from(drawer.querySelectorAll('.enquiry-chip'));
+    const eqBudgetChips = Array.from(drawer.querySelectorAll('.enquiry-budget-chip'));
+    const eqMsgEl = drawer.querySelector('#eqMsg');
+    const eqCharCounter = drawer.querySelector('#eqCharCounter');
+    let selectedEqBudget = '';
     let prevFocus = null;
+
+    if (eqMsgEl && eqCharCounter) {
+      eqMsgEl.addEventListener('input', () => {
+        const len = eqMsgEl.value.trim().length;
+        eqCharCounter.textContent = `${len} / 10 min`;
+        eqCharCounter.classList.toggle('ready', len >= 10);
+      });
+    }
+
+    eqBudgetChips.forEach((b) => {
+      b.addEventListener('click', () => {
+        const active = b.getAttribute('aria-pressed') === 'true';
+        eqBudgetChips.forEach((x) => x.setAttribute('aria-pressed', 'false'));
+        if (!active) {
+          b.setAttribute('aria-pressed', 'true');
+          selectedEqBudget = b.getAttribute('data-budget') || '';
+        } else {
+          selectedEqBudget = '';
+        }
+      });
+    });
 
     const setDrawerOpen = (open) => {
       btn.setAttribute('aria-expanded', String(open));
@@ -789,10 +843,17 @@
           .filter((c) => c.getAttribute('aria-pressed') === 'true')
           .map((c) => c.textContent.trim());
         const topic = picked.length ? ` (${picked.join(', ')})` : '';
-        status.textContent = `Thank you, ${nameVal}. Your enquiry${topic} has been validated locally. Connect this form to your backend endpoint when deploying.`;
+        const bText = selectedEqBudget ? ` · Budget: ${selectedEqBudget}` : '';
+        status.textContent = `Thank you, ${nameVal}. Your enquiry${topic}${bText} has been validated locally. Connect this form to your backend endpoint when deploying.`;
         status.classList.add('show');
         form.reset();
         chips.forEach((c) => c.setAttribute('aria-pressed', 'false'));
+        eqBudgetChips.forEach((b) => b.setAttribute('aria-pressed', 'false'));
+        selectedEqBudget = '';
+        if (eqCharCounter) {
+          eqCharCounter.textContent = '0 / 10 min';
+          eqCharCounter.classList.remove('ready');
+        }
       });
     }
   })();
