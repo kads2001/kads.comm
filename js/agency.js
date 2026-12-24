@@ -9,7 +9,6 @@
 
   const root = document.documentElement;
   const siteHeader = document.querySelector('.site-header');
-  const themeBtn = document.getElementById('themeToggle');
   const navLogo = document.getElementById('navLogo');
   const footerLogo = document.getElementById('footerLogo');
   const mobileBtn = document.getElementById('mobileToggle');
@@ -17,52 +16,23 @@
 
   function updateNavLogo() {
     if (!navLogo) return;
-    const isDark = root.getAttribute('data-theme') === 'dark';
     const isScrolled = siteHeader ? siteHeader.classList.contains('is-scrolled') : true;
     const isMenuOpen = siteHeader ? siteHeader.classList.contains('menu-open') : false;
-    const useDarkBgLogo = isDark || (!isScrolled && !isMenuOpen);
+    const useDarkBgLogo = !isScrolled && !isMenuOpen;
     navLogo.src = useDarkBgLogo
       ? 'assets/logos/kads-logo-compact-dark.svg'
       : 'assets/logos/kads-logo-compact-light.svg';
   }
 
   /* ------------------------------------------------------------------------
-     1. Dual-Mode Theme Switcher (persisted in localStorage)
+     1. Light Theme Lock (light version only)
      ------------------------------------------------------------------------ */
-  function applyTheme(theme) {
-    root.setAttribute('data-theme', theme);
-    const isDark = theme === 'dark';
-
-    updateNavLogo();
-    if (footerLogo) footerLogo.src = 'assets/logos/kads-logo-compact-dark.svg';
-
-    if (themeBtn) {
-      themeBtn.setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme');
-      themeBtn.innerHTML = isDark
-        ? '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>'
-        : '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>';
-    }
-
-    try {
-      localStorage.setItem('kads-agency-theme', theme);
-    } catch (_) {
-      // Ignore storage errors in restricted contexts
-    }
-  }
-
-  let initialTheme = 'light';
+  root.setAttribute('data-theme', 'light');
+  updateNavLogo();
+  if (footerLogo) footerLogo.src = 'assets/logos/kads-logo-compact-dark.svg';
   try {
-    const saved = localStorage.getItem('kads-agency-theme');
-    if (saved === 'dark' || saved === 'light') initialTheme = saved;
+    localStorage.setItem('kads-agency-theme', 'light');
   } catch (_) {}
-  applyTheme(initialTheme);
-
-  if (themeBtn) {
-    themeBtn.addEventListener('click', () => {
-      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      applyTheme(next);
-    });
-  }
 
   /* ------------------------------------------------------------------------
      2. Mobile Navigation Drawer
