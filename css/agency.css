@@ -3289,6 +3289,20 @@ section[id] {
 }
 
 /* Preloader Center — KADS Logo & Branding Construction Animation */
+.preloader-minimal {
+  align-items: center;
+  justify-content: center;
+}
+
+.preloader-bar-center {
+  width: min(260px, 70vw);
+  height: 2px;
+  margin-top: 14px;
+  margin-bottom: 0;
+  background: rgba(245, 244, 240, 0.14);
+  border-radius: 999px;
+}
+
 .preloader-center {
   position: relative;
   display: flex;
