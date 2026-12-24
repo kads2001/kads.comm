@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="KADS Geometric Symbol">
+  <title>KADS Digital Solutions Symbol</title>
+  <defs>
+    <linearGradient id="kads-sym-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <linearGradient id="kads-sym-accent" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#00F0FF" />
+    </linearGradient>
+    <linearGradient id="kads-sym-indigo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+  </defs>
+  <g>
+    <path d="M12 12 H36 V108 H12 Z" fill="url(#kads-sym-cyan)" />
+    <path d="M12 12 H22 V108 H12 Z" fill="#FFFFFF" opacity="0.22" />
+    <path d="M84 12 L108 12 L62 58 L42 58 L42 54 Z" fill="url(#kads-sym-accent)" />
+    <path d="M42 54 L66 54 L62 58 L42 58 Z" fill="#00F0FF" />
+    <path d="M42 62 L62 62 L108 108 L84 108 L42 66 Z" fill="url(#kads-sym-indigo)" />
+  </g>
+</svg>

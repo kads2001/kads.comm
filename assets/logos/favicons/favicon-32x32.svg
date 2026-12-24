@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="KADS Favicon 32px">
+  <rect width="32" height="32" rx="7" fill="#070B14" />
+  <g transform="translate(3, 3) scale(0.216667)">
+    <path d="M12 12 H36 V108 H12 Z" fill="#00F0FF" />
+    <path d="M84 12 L108 12 L62 58 L42 58 L42 54 Z" fill="#06B6D4" />
+    <path d="M42 54 L66 54 L62 58 L42 58 Z" fill="#00F0FF" />
+    <path d="M42 62 L62 62 L108 108 L84 108 L42 66 Z" fill="#6366F1" />
+  </g>
+</svg>

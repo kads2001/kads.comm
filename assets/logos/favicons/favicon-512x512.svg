@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="KADS App Icon 512px">
+  <defs>
+    <linearGradient id="fav512-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <linearGradient id="fav512-accent" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#00F0FF" />
+    </linearGradient>
+    <linearGradient id="fav512-indigo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+      <radialGradient id="fav512-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#070B14" />
+  <rect x="2" y="2" width="508" height="508" rx="110" fill="none" stroke="rgba(255, 255, 255, 0.08)" stroke-width="4" />
+  <circle cx="256" cy="256" r="220" fill="url(#fav512-glow)" />
+  <g transform="translate(64, 64) scale(3.2)">
+  <g>
+    <path d="M12 12 H36 V108 H12 Z" fill="url(#fav512-cyan)" />
+    <path d="M12 12 H22 V108 H12 Z" fill="#FFFFFF" opacity="0.22" />
+    <path d="M84 12 L108 12 L62 58 L42 58 L42 54 Z" fill="url(#fav512-accent)" />
+    <path d="M42 54 L66 54 L62 58 L42 58 Z" fill="#00F0FF" />
+    <path d="M42 62 L62 62 L108 108 L84 108 L42 66 Z" fill="url(#fav512-indigo)" />
+  </g>
+  </g>
+</svg>

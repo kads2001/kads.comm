@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="100%" height="100%" role="img" aria-label="KADS Branded Merchandise Specifications">
+  <title>KADS Branded Merchandise &amp; Physical Goods Specifications</title>
+  <defs>
+    <linearGradient id="m-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <linearGradient id="m-accent" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#00F0FF" />
+    </linearGradient>
+    <linearGradient id="m-indigo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+      <linearGradient id="m-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#m-bg)" />
+
+  <g transform="translate(80, 80)">
+    <text font-family="'Plus Jakarta Sans', -apple-system, sans-serif" font-size="36" font-weight="800" fill="#F8FAFC">
+      KADS Branded Merchandise &amp; Physical Goods Specifications
+    </text>
+    <text y="34" font-family="'Inter', -apple-system, sans-serif" font-size="16" font-weight="500" fill="#CBD5E1">
+      Fabrication guidelines, material treatments, and canonical vector placement tolerances.
+    </text>
+  </g>
+
+  <!-- 01. PREMIUM HEAVYWEIGHT HOODIE (Actual Hoodie with Hood, Pocket & Drawstrings) -->
+  <g transform="translate(80, 160)">
+    <rect width="450" height="360" rx="16" fill="#0D1527" stroke="rgba(255,255,255,0.10)" stroke-width="1.5" />
+    <text x="30" y="44" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">01. Premium Heavyweight Hoodie</text>
+    <text x="30" y="68" font-family="'Inter', sans-serif" font-size="12" font-weight="600" fill="#22D3EE">450 GSM French Terry Cotton • Obsidian Black</text>
+
+    <!-- Hoodie Silhouette with Hood -->
+    <path d="M188 124 C188 94 262 94 262 124 L292 132 L346 186 L316 212 L288 182 L288 302 H162 V182 L134 212 L104 186 L158 132 Z" fill="#131E36" stroke="#334155" stroke-width="2" stroke-linejoin="round" />
+    <!-- Inner Hood Opening -->
+    <path d="M196 124 C205 104 245 104 254 124 C240 134 210 134 196 124 Z" fill="#070B14" stroke="#334155" stroke-width="1.5" />
+    <!-- Drawstrings -->
+    <line x1="215" y1="132" x2="215" y2="174" stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round" />
+    <line x1="235" y1="132" x2="235" y2="174" stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round" />
+    <!-- Kangaroo Pocket & Ribbing -->
+    <path d="M186 244 H264 L274 286 H176 Z" fill="#0F172A" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" />
+    <rect x="162" y="294" width="126" height="8" rx="2" fill="#1E293B" />
+    <!-- Left-Chest Embroidered Canonical Monogram -->
+    <g transform="translate(244, 152) scale(0.28)">
+  <g>
+    <path d="M12 12 H36 V108 H12 Z" fill="url(#m-cyan)" />
+    <path d="M12 12 H22 V108 H12 Z" fill="#FFFFFF" opacity="0.22" />
+    <path d="M84 12 L108 12 L62 58 L42 58 L42 54 Z" fill="url(#m-accent)" />
+    <path d="M42 54 L66 54 L62 58 L42 58 Z" fill="#00F0FF" />
+    <path d="M42 62 L62 62 L108 108 L84 108 L42 66 Z" fill="url(#m-indigo)" />
+  </g>
+    </g>
+    <text x="30" y="336" font-family="'JetBrains Mono', monospace" font-size="11" fill="#CBD5E1">SPEC: 45mm Left-Chest Embroidery + Back Wordmark</text>
+  </g>
+
+  <!-- 02. HARDCOVER TECH JOURNAL (Ribbon tucked cleanly at bottom, spine on left) -->
+  <g transform="translate(575, 160)">
+    <rect width="450" height="360" rx="16" fill="#0D1527" stroke="rgba(255,255,255,0.10)" stroke-width="1.5" />
+    <text x="30" y="44" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">02. Hardcover Tech Journal</text>
+    <text x="30" y="68" font-family="'Inter', sans-serif" font-size="12" font-weight="600" fill="#22D3EE">Matte Vegan Leather • Dot Grid 120 GSM Paper</text>
+
+    <!-- Bottom Bookmark Ribbon Protruding Below Cover -->
+    <polygon points="222,286 232,286 232,312 227,306 222,312" fill="#00F0FF" />
+    <!-- Notebook Body -->
+    <rect x="148" y="94" width="156" height="200" rx="10" fill="#070B14" stroke="#334155" stroke-width="2" />
+    <!-- Left Spine Crease -->
+    <line x1="166" y1="94" x2="166" y2="294" stroke="#1E293B" stroke-width="2" />
+    <!-- Elastic Closure Band -->
+    <rect x="284" y="94" width="6" height="200" fill="#1E293B" />
+    <!-- Debossed & Cyan Foil Canonical Symbol Centered -->
+    <g transform="translate(198, 164) scale(0.5)">
+  <g>
+    <path d="M12 12 H36 V108 H12 Z" fill="url(#m-cyan)" />
+    <path d="M12 12 H22 V108 H12 Z" fill="#FFFFFF" opacity="0.22" />
+    <path d="M84 12 L108 12 L62 58 L42 58 L42 54 Z" fill="url(#m-accent)" />
+    <path d="M42 54 L66 54 L62 58 L42 58 Z" fill="#00F0FF" />
+    <path d="M42 62 L62 62 L108 108 L84 108 L42 66 Z" fill="url(#m-indigo)" />
+  </g>
+    </g>
+    <text x="30" y="336" font-family="'JetBrains Mono', monospace" font-size="11" fill="#CBD5E1">SPEC: Blind Deboss + Metallic Cyan Foil Accents</text>
+  </g>
+
+  <!-- 03. MATTE CERAMIC STUDIO MUG (Compact Lockup Properly Centered Inside Mug Body) -->
+  <g transform="translate(1070, 160)">
+    <rect width="450" height="360" rx="16" fill="#0D1527" stroke="rgba(255,255,255,0.10)" stroke-width="1.5" />
+    <text x="30" y="44" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">03. Matte Ceramic Studio Mug</text>
+    <text x="30" y="68" font-family="'Inter', sans-serif" font-size="12" font-weight="600" fill="#22D3EE">12oz Double-Walled Ceramic • Soft Touch Finish</text>
+
+    <!-- Handle -->
+    <path d="M294 148 C342 148 342 252 294 252" fill="none" stroke="#334155" stroke-width="18" stroke-linecap="round" />
+    <path d="M294 148 C342 148 342 252 294 252" fill="none" stroke="#0F172A" stroke-width="10" stroke-linecap="round" />
+    <!-- Mug Body (x=136..296, width=160) -->
+    <rect x="136" y="120" width="160" height="176" rx="14" fill="#070B14" stroke="#334155" stroke-width="2" />
+    <!-- Rim Highlight -->
+    <line x1="146" y1="126" x2="286" y2="126" stroke="#334155" stroke-width="2" stroke-linecap="round" />
+    <!-- Laser Etched Compact Lockup (384 * 0.30 = 115.2 wide, centered at 216 -> x=158) -->
+    <g transform="translate(158, 190) scale(0.30)">
+  <g>
+    <path d="M12 12 H36 V108 H12 Z" fill="url(#m-cyan)" />
+    <path d="M12 12 H22 V108 H12 Z" fill="#FFFFFF" opacity="0.22" />
+    <path d="M84 12 L108 12 L62 58 L42 58 L42 54 Z" fill="url(#m-accent)" />
+    <path d="M42 54 L66 54 L62 58 L42 58 Z" fill="#00F0FF" />
+    <path d="M42 62 L62 62 L108 108 L84 108 L42 66 Z" fill="url(#m-indigo)" />
+  </g>
+      <path d="M132.00 91.29L132.00 28.71L145.02 28.71L145.02 60.04L141.41 58.78L166.44 28.71L182.74 28.71L157.96 58.61L158.71 49.37L183.24 91.29L168.04 91.29L152.75 64.83L145.02 74.15L145.02 91.29ZM189.59 91.29L210.76 28.71L228.06 28.71L249.23 91.29L235.03 91.29L230.83 78.52L207.90 78.52L203.70 91.29ZM211.51 67.18L227.22 67.18L217.64 37.61L221.17 37.61ZM260.20 91.29L260.20 28.71L280.61 28.71Q290.77 28.71 298.25 32.74Q305.72 36.77 309.84 43.83Q313.96 50.89 313.96 59.96Q313.96 69.03 309.84 76.13Q305.72 83.23 298.25 87.26Q290.77 91.29 280.61 91.29ZM273.22 79.95L280.94 79.95Q287.08 79.95 291.53 77.47Q295.98 74.99 298.46 70.50Q300.94 66.01 300.94 59.96Q300.94 53.83 298.46 49.37Q295.98 44.92 291.53 42.49Q287.08 40.05 280.94 40.05L273.22 40.05ZM349.54 92.30Q343.66 92.30 338.49 90.16Q333.32 88.01 329.59 84.07Q325.85 80.12 324.00 74.74L334.67 69.95Q337.02 75.08 341.18 78.02Q345.34 80.96 350.38 80.96Q353.06 80.96 355.00 80.12Q356.93 79.28 358.02 77.81Q359.11 76.34 359.11 74.32Q359.11 72.14 357.77 70.58Q356.42 69.03 353.57 68.11L341.30 64.07Q333.83 61.64 330.05 57.14Q326.27 52.65 326.27 46.35Q326.27 40.81 329.00 36.61Q331.73 32.41 336.64 30.05Q341.56 27.70 347.94 27.70Q353.57 27.70 358.36 29.63Q363.14 31.57 366.63 35.09Q370.12 38.62 371.88 43.58L361.30 48.37Q359.53 44.00 356.00 41.52Q352.48 39.04 347.94 39.04Q345.34 39.04 343.32 39.88Q341.30 40.72 340.21 42.28Q339.12 43.83 339.12 45.85Q339.12 48.03 340.55 49.67Q341.98 51.31 344.83 52.23L356.84 56.09Q364.40 58.53 368.14 62.90Q371.88 67.27 371.88 73.57Q371.88 79.03 369.02 83.27Q366.17 87.51 361.17 89.90Q356.17 92.30 349.54 92.30Z" fill="#FFFFFF" />
+    </g>
+    <text x="30" y="336" font-family="'JetBrains Mono', monospace" font-size="11" fill="#CBD5E1">SPEC: Precision Laser-Engraved White &amp; Cyan Mark</text>
+  </g>
+
+  <!-- 04. EVENT LANYARD & SMART RFID BADGE (Aligned Clasp + Step-and-Repeat + Bounded Logo) -->
+  <g transform="translate(80, 560)">
+    <rect width="700" height="380" rx="16" fill="#0D1527" stroke="rgba(255,255,255,0.10)" stroke-width="1.5" />
+    <text x="30" y="44" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">04. Event Lanyard &amp; Smart RFID Badge</text>
+    <text x="30" y="68" font-family="'Inter', sans-serif" font-size="12" font-weight="600" fill="#22D3EE">20mm Recycled PET Strap + Matte Acrylic Pass</text>
+
+    <!-- Lanyard Strap with Step-and-Repeat Markings -->
+    <path d="M196 100 L236 202 L264 202 L304 100" fill="none" stroke="#0284C7" stroke-width="20" stroke-linejoin="round" />
+    <line x1="204" y1="120" x2="212" y2="140" stroke="#00F0FF" stroke-width="3" stroke-linecap="round" />
+    <line x1="220" y1="160" x2="228" y2="180" stroke="#00F0FF" stroke-width="3" stroke-linecap="round" />
+    <line x1="296" y1="120" x2="288" y2="140" stroke="#00F0FF" stroke-width="3" stroke-linecap="round" />
+    <line x1="280" y1="160" x2="272" y2="180" stroke="#00F0FF" stroke-width="3" stroke-linecap="round" />
+    <!-- Brushed Metal Clasp -->
+    <rect x="240" y="200" width="20" height="24" rx="4" fill="#94A3B8" />
+    <rect x="245" y="218" width="10" height="14" rx="2" fill="#CBD5E1" />
+
+    <!-- Badge Card (x=170..330, width=160) -->
+    <rect x="170" y="232" width="160" height="114" rx="10" fill="#070B14" stroke="#334155" stroke-width="2" />
+    <rect x="234" y="238" width="32" height="5" rx="2.5" fill="#1E293B" />
+    <!-- Compact Lockup Centered inside Badge (384 * 0.28 = 107.5 wide -> x=196) -->
+    <g transform="translate(196, 256) scale(0.28)">
+  <g>
+    <path d="M12 12 H36 V108 H12 Z" fill="url(#m-cyan)" />
+    <path d="M12 12 H22 V108 H12 Z" fill="#FFFFFF" opacity="0.22" />
+    <path d="M84 12 L108 12 L62 58 L42 58 L42 54 Z" fill="url(#m-accent)" />
+    <path d="M42 54 L66 54 L62 58 L42 58 Z" fill="#00F0FF" />
+    <path d="M42 62 L62 62 L108 108 L84 108 L42 66 Z" fill="url(#m-indigo)" />
+  </g>
+      <path d="M132.00 91.29L132.00 28.71L145.02 28.71L145.02 60.04L141.41 58.78L166.44 28.71L182.74 28.71L157.96 58.61L158.71 49.37L183.24 91.29L168.04 91.29L152.75 64.83L145.02 74.15L145.02 91.29ZM189.59 91.29L210.76 28.71L228.06 28.71L249.23 91.29L235.03 91.29L230.83 78.52L207.90 78.52L203.70 91.29ZM211.51 67.18L227.22 67.18L217.64 37.61L221.17 37.61ZM260.20 91.29L260.20 28.71L280.61 28.71Q290.77 28.71 298.25 32.74Q305.72 36.77 309.84 43.83Q313.96 50.89 313.96 59.96Q313.96 69.03 309.84 76.13Q305.72 83.23 298.25 87.26Q290.77 91.29 280.61 91.29ZM273.22 79.95L280.94 79.95Q287.08 79.95 291.53 77.47Q295.98 74.99 298.46 70.50Q300.94 66.01 300.94 59.96Q300.94 53.83 298.46 49.37Q295.98 44.92 291.53 42.49Q287.08 40.05 280.94 40.05L273.22 40.05ZM349.54 92.30Q343.66 92.30 338.49 90.16Q333.32 88.01 329.59 84.07Q325.85 80.12 324.00 74.74L334.67 69.95Q337.02 75.08 341.18 78.02Q345.34 80.96 350.38 80.96Q353.06 80.96 355.00 80.12Q356.93 79.28 358.02 77.81Q359.11 76.34 359.11 74.32Q359.11 72.14 357.77 70.58Q356.42 69.03 353.57 68.11L341.30 64.07Q333.83 61.64 330.05 57.14Q326.27 52.65 326.27 46.35Q326.27 40.81 329.00 36.61Q331.73 32.41 336.64 30.05Q341.56 27.70 347.94 27.70Q353.57 27.70 358.36 29.63Q363.14 31.57 366.63 35.09Q370.12 38.62 371.88 43.58L361.30 48.37Q359.53 44.00 356.00 41.52Q352.48 39.04 347.94 39.04Q345.34 39.04 343.32 39.88Q341.30 40.72 340.21 42.28Q339.12 43.83 339.12 45.85Q339.12 48.03 340.55 49.67Q341.98 51.31 344.83 52.23L356.84 56.09Q364.40 58.53 368.14 62.90Q371.88 67.27 371.88 73.57Q371.88 79.03 369.02 83.27Q366.17 87.51 361.17 89.90Q356.17 92.30 349.54 92.30Z" fill="#F8FAFC" />
+    </g>
+    <rect x="196" y="302" width="96" height="7" rx="3.5" fill="#00F0FF" />
+    <rect x="196" y="316" width="64" height="5" rx="2.5" fill="#64748B" />
+
+    <text x="370" y="160" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Technical Conference &amp; Event Gear</text>
+    <text x="370" y="188" font-family="'Inter', sans-serif" font-size="13" fill="#CBD5E1">High-durability matte strap with step-and-repeat</text>
+    <text x="370" y="208" font-family="'Inter', sans-serif" font-size="13" fill="#CBD5E1">KADS mark in reflective cyan ink on recycled PET.</text>
+    <text x="370" y="246" font-family="'JetBrains Mono', monospace" font-size="11" fill="#22D3EE">FABRICATION: Sublimated Jacquard + RFID Inlay</text>
+  </g>
+
+  <!-- 05. HEAVYWEIGHT CANVAS TOTE (Lockup Properly Centered & Bounded Inside Bag) -->
+  <g transform="translate(820, 560)">
+    <rect width="700" height="380" rx="16" fill="#0D1527" stroke="rgba(255,255,255,0.10)" stroke-width="1.5" />
+    <text x="30" y="44" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">05. Heavyweight Canvas Developer Tote</text>
+    <text x="30" y="68" font-family="'Inter', sans-serif" font-size="12" font-weight="600" fill="#22D3EE">16oz Organic Heavyweight Canvas • Midnight Ink</text>
+
+    <!-- Handles -->
+    <path d="M188 192 C188 112 272 112 272 192" fill="none" stroke="#334155" stroke-width="14" stroke-linecap="round" />
+    <!-- Bag Body (x=140..320, width=180) -->
+    <rect x="140" y="192" width="180" height="156" rx="8" fill="#070B14" stroke="#334155" stroke-width="2" />
+    <!-- Box-stitch handle tabs -->
+    <rect x="180" y="192" width="16" height="12" fill="#1E293B" />
+    <rect x="264" y="192" width="16" height="12" fill="#1E293B" />
+    <!-- Tote Screenprint Centered (384 * 0.32 = 122.9 wide -> x=168.5) -->
+    <g transform="translate(169, 250) scale(0.32)">
+  <g>
+    <path d="M12 12 H36 V108 H12 Z" fill="url(#m-cyan)" />
+    <path d="M12 12 H22 V108 H12 Z" fill="#FFFFFF" opacity="0.22" />
+    <path d="M84 12 L108 12 L62 58 L42 58 L42 54 Z" fill="url(#m-accent)" />
+    <path d="M42 54 L66 54 L62 58 L42 58 Z" fill="#00F0FF" />
+    <path d="M42 62 L62 62 L108 108 L84 108 L42 66 Z" fill="url(#m-indigo)" />
+  </g>
+      <path d="M132.00 91.29L132.00 28.71L145.02 28.71L145.02 60.04L141.41 58.78L166.44 28.71L182.74 28.71L157.96 58.61L158.71 49.37L183.24 91.29L168.04 91.29L152.75 64.83L145.02 74.15L145.02 91.29ZM189.59 91.29L210.76 28.71L228.06 28.71L249.23 91.29L235.03 91.29L230.83 78.52L207.90 78.52L203.70 91.29ZM211.51 67.18L227.22 67.18L217.64 37.61L221.17 37.61ZM260.20 91.29L260.20 28.71L280.61 28.71Q290.77 28.71 298.25 32.74Q305.72 36.77 309.84 43.83Q313.96 50.89 313.96 59.96Q313.96 69.03 309.84 76.13Q305.72 83.23 298.25 87.26Q290.77 91.29 280.61 91.29ZM273.22 79.95L280.94 79.95Q287.08 79.95 291.53 77.47Q295.98 74.99 298.46 70.50Q300.94 66.01 300.94 59.96Q300.94 53.83 298.46 49.37Q295.98 44.92 291.53 42.49Q287.08 40.05 280.94 40.05L273.22 40.05ZM349.54 92.30Q343.66 92.30 338.49 90.16Q333.32 88.01 329.59 84.07Q325.85 80.12 324.00 74.74L334.67 69.95Q337.02 75.08 341.18 78.02Q345.34 80.96 350.38 80.96Q353.06 80.96 355.00 80.12Q356.93 79.28 358.02 77.81Q359.11 76.34 359.11 74.32Q359.11 72.14 357.77 70.58Q356.42 69.03 353.57 68.11L341.30 64.07Q333.83 61.64 330.05 57.14Q326.27 52.65 326.27 46.35Q326.27 40.81 329.00 36.61Q331.73 32.41 336.64 30.05Q341.56 27.70 347.94 27.70Q353.57 27.70 358.36 29.63Q363.14 31.57 366.63 35.09Q370.12 38.62 371.88 43.58L361.30 48.37Q359.53 44.00 356.00 41.52Q352.48 39.04 347.94 39.04Q345.34 39.04 343.32 39.88Q341.30 40.72 340.21 42.28Q339.12 43.83 339.12 45.85Q339.12 48.03 340.55 49.67Q341.98 51.31 344.83 52.23L356.84 56.09Q364.40 58.53 368.14 62.90Q371.88 67.27 371.88 73.57Q371.88 79.03 369.02 83.27Q366.17 87.51 361.17 89.90Q356.17 92.30 349.54 92.30Z" fill="#F8FAFC" />
+    </g>
+
+    <text x="370" y="160" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Modern Studio Carryall</text>
+    <text x="370" y="188" font-family="'Inter', sans-serif" font-size="13" fill="#CBD5E1">Reinforced box-stitched handles sized for 16-inch</text>
+    <text x="370" y="208" font-family="'Inter', sans-serif" font-size="13" fill="#CBD5E1">laptops, power bricks, and technical hardware.</text>
+    <text x="370" y="246" font-family="'JetBrains Mono', monospace" font-size="11" fill="#22D3EE">PRINT SPEC: Water-Based Cyan/Indigo Screenprint</text>
+  </g>
+</svg>

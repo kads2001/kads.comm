@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KADS Digital Solutions — Business Cards Preview</title>
+  <link rel="icon" type="image/svg+xml" href="../logos/favicons/favicon-32x32.svg">
+  <link rel="stylesheet" href="../../css/brand-system.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--color-bg);
+      color: var(--color-text-primary);
+      font-family: var(--kads-font-body);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 28px 16px 48px;
+    }
+    .topbar {
+      width: 100%;
+      max-width: 1000px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 28px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .back-link {
+      background-color: var(--color-surface);
+      color: var(--color-text-secondary);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: var(--kads-radius-full);
+      border: 1px solid var(--color-border);
+      transition: var(--kads-transition);
+    }
+    .back-link:hover {
+      color: var(--color-accent-text);
+      border-color: var(--color-accent);
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 28px;
+      max-width: 680px;
+    }
+    h1 {
+      font-family: var(--kads-font-display);
+      font-size: clamp(1.6rem, 3vw, 2.25rem);
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: var(--color-text-primary);
+    }
+    .subtitle {
+      color: var(--color-text-secondary);
+      font-size: 0.95rem;
+    }
+    .controls {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .btn {
+      background-color: var(--color-surface);
+      border: 1px solid var(--color-border);
+      color: var(--color-text-primary);
+      padding: 10px 20px;
+      border-radius: var(--kads-radius-full);
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      min-height: 42px;
+      transition: var(--kads-transition);
+    }
+    .btn:hover {
+      border-color: var(--color-accent-text);
+      color: var(--color-accent-text);
+    }
+    .btn.active {
+      background-color: var(--color-accent-subtle);
+      border-color: var(--color-accent);
+      color: var(--color-accent-text);
+    }
+    .card-display {
+      max-width: 1000px;
+      width: 100%;
+      background-color: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--kads-radius-lg);
+      padding: 28px;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.4);
+    }
+    .card-display img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: var(--kads-radius-md);
+    }
+    .specs-grid {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      font-size: 0.875rem;
+      color: var(--color-text-secondary);
+    }
+    .spec-item {
+      background-color: var(--color-surface-card);
+      padding: 14px 16px;
+      border-radius: var(--kads-radius-md);
+      border: 1px solid var(--color-border);
+    }
+    .spec-label {
+      font-family: var(--kads-font-mono);
+      font-size: 0.75rem;
+      color: var(--color-accent-text);
+      font-weight: 700;
+      margin-bottom: 4px;
+      letter-spacing: 0.5px;
+    }
+    .actions-row {
+      display: flex;
+      gap: 12px;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+    .download-link {
+      font-family: var(--kads-font-mono);
+      font-size: 0.75rem;
+      color: var(--color-accent-text);
+      text-decoration: none;
+      padding: 9px 14px;
+      border-radius: var(--kads-radius-sm);
+      border: 1px solid var(--color-accent-border);
+      background-color: var(--color-accent-subtle);
+    }
+    .download-link:hover {
+      border-color: var(--color-accent-text);
+    }
+    @media (max-width: 600px) {
+      .card-display { padding: 16px; }
+    }
+    @media print {
+      body { padding: 0; }
+      .topbar, .controls, .specs-grid, .actions-row { display: none; }
+      .card-display { border: none; box-shadow: none; background: transparent; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <a href="../../index.html" class="back-link">&larr; Back to Brand Portal</a>
+    <button type="button" class="btn" onclick="window.print()">Print Preview</button>
+  </div>
+
+  <div class="header">
+    <h1>Business Card System</h1>
+    <p class="subtitle">Standard International ISO 7810 Format (85mm &times; 55mm / 3.35" &times; 2.17")</p>
+  </div>
+
+  <div class="controls" role="group" aria-label="Business Card Variant">
+    <button type="button" class="btn active" data-mode="dark" aria-pressed="true">Executive Dark Card</button>
+    <button type="button" class="btn" data-mode="light" aria-pressed="false">Clean Technical Light Card</button>
+  </div>
+
+  <main class="card-display">
+    <img id="cardImage" src="business-card-dark.svg" alt="KADS Executive Dark Business Card front and back vector spread">
+    <div class="specs-grid">
+      <div class="spec-item">
+        <div class="spec-label">DIMENSIONS</div>
+        <div>85mm &times; 55mm (3.35" &times; 2.17") + 3mm bleed</div>
+      </div>
+      <div class="spec-item">
+        <div class="spec-label">STOCK &amp; TRIM</div>
+        <div>450gsm Silk Matte + Cyan Edge Foil</div>
+      </div>
+      <div class="spec-item">
+        <div class="spec-label">FINISH</div>
+        <div>Spot UV Glaze on Kinetic K Mark</div>
+      </div>
+      <div class="spec-item">
+        <div class="spec-label">OUTPUT</div>
+        <div>Pure Vector SVG (Outlined Typography)</div>
+      </div>
+    </div>
+    <div class="actions-row">
+      <a class="download-link" href="business-card-dark.svg" download>Download Dark Vector (SVG)</a>
+      <a class="download-link" href="business-card-light.svg" download>Download Light Vector (SVG)</a>
+    </div>
+  </main>
+
+  <script>
+    const buttons = document.querySelectorAll('.controls .btn');
+    const img = document.getElementById('cardImage');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.dataset.mode;
+        buttons.forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('active', active);
+          b.setAttribute('aria-pressed', String(active));
+        });
+        img.src = mode === 'dark' ? 'business-card-dark.svg' : 'business-card-light.svg';
+        img.alt = mode === 'dark'
+          ? 'KADS Executive Dark Business Card front and back vector spread'
+          : 'KADS Clean Technical Light Business Card front and back vector spread';
+      });
+    });
+  </script>
+</body>
+</html>

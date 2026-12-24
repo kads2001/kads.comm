@@ -1,0 +1,20 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-11-25T08:16:21.104Z",
+        "reason": "Brand identity spec pins Inter for neutral body/UI typography"
+      },
+      {
+        "rule": "overused-font",
+        "value": "plus jakarta sans",
+        "createdAt": "2026-11-25T08:16:21.111Z",
+        "reason": "Brand identity spec pins Plus Jakarta Sans for display typography"
+      }
+    ]
+  }
+}

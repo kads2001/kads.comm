@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KADS Digital Solutions — Corporate Letterhead &amp; Document Template</title>
+  <link rel="icon" type="image/svg+xml" href="../logos/favicons/favicon-32x32.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <style id="pageSizeRule">
+    @page { size: A4; margin: 18mm; }
+  </style>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #E2E8F0;
+      color: #0F172A;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.6;
+      padding: 24px 16px 48px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+    .toolbar {
+      width: 100%;
+      max-width: 215.9mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      background: #070B14;
+      color: #F8FAFC;
+      padding: 12px 18px;
+      border-radius: 12px;
+    }
+    .toolbar a {
+      color: #CBD5E1;
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 600;
+    }
+    .toolbar a:hover { color: #22D3EE; }
+    .toolbar-controls {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .tool-btn {
+      background: #0F172A;
+      border: 1px solid rgba(255,255,255,0.14);
+      color: #F8FAFC;
+      padding: 8px 14px;
+      border-radius: 9999px;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tool-btn.active {
+      background: rgba(6, 182, 212, 0.16);
+      border-color: #06B6D4;
+      color: #22D3EE;
+    }
+    .tool-btn.primary {
+      background: #0369A1;
+      border-color: #0369A1;
+      color: #FFFFFF;
+    }
+    .sheet {
+      background: #FFFFFF;
+      width: 210mm;
+      min-height: 297mm;
+      padding: 20mm 20mm 16mm;
+      box-shadow: 0 16px 36px rgba(15, 23, 42, 0.14);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .sheet.letter {
+      width: 215.9mm;
+      min-height: 279.4mm;
+    }
+    .top-accent-bar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, #0369A1 0%, #4F46E5 100%);
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #CBD5E1;
+      margin-bottom: 28px;
+    }
+    .brand-logo {
+      height: 44px;
+      width: auto;
+    }
+    .header-contact {
+      text-align: right;
+      font-size: 0.75rem;
+      color: #475569;
+      line-height: 1.55;
+    }
+    .header-contact strong {
+      color: #0F172A;
+    }
+    .doc-meta {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-bottom: 28px;
+      font-size: 0.8125rem;
+    }
+    .meta-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #0369A1;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .recipient-block {
+      color: #334155;
+    }
+    .recipient-name {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.9375rem;
+      color: #0F172A;
+      margin-bottom: 2px;
+    }
+    .subject-line {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.0625rem;
+      font-weight: 800;
+      color: #0F172A;
+      border-bottom: 2px solid #0369A1;
+      padding-bottom: 8px;
+      margin-bottom: 24px;
+      letter-spacing: -0.01em;
+    }
+    .letter-body {
+      font-size: 0.875rem;
+      color: #1E293B;
+      line-height: 1.7;
+      margin-bottom: 36px;
+      flex-grow: 1;
+    }
+    .letter-body p {
+      margin-bottom: 16px;
+      max-width: 68ch;
+    }
+    .signature-block {
+      margin-top: 28px;
+    }
+    .sign-name {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1rem;
+      color: #0F172A;
+      margin-top: 20px;
+    }
+    .sign-title {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: #0369A1;
+    }
+    .sign-org {
+      font-size: 0.75rem;
+      color: #475569;
+    }
+    .footer {
+      border-top: 1px solid #CBD5E1;
+      padding-top: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 0.75rem;
+      color: #475569;
+    }
+    @media screen and (max-width: 840px) {
+      .sheet, .sheet.letter {
+        width: 100%;
+        min-height: auto;
+        padding: 24px 20px;
+      }
+      .header, .doc-meta {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+      }
+      .header-contact { text-align: left; }
+    }
+    @media print {
+      body { background: transparent; padding: 0; }
+      .toolbar { display: none; }
+      .sheet, .sheet.letter { box-shadow: none; width: 100%; min-height: auto; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="../../index.html">&larr; Back to Brand Portal</a>
+    <div class="toolbar-controls">
+      <button type="button" class="tool-btn active" id="btnA4" aria-pressed="true">A4 (210 &times; 297mm)</button>
+      <button type="button" class="tool-btn" id="btnLetter" aria-pressed="false">US Letter (8.5" &times; 11")</button>
+      <button type="button" class="tool-btn primary" onclick="window.print()">Print / Save PDF</button>
+    </div>
+  </div>
+
+  <main class="sheet" id="letterSheet">
+    <div class="top-accent-bar"></div>
+
+    <div>
+      <header class="header">
+        <img class="brand-logo" src="../logos/kads-logo-primary-light.svg" alt="KADS Digital Solutions">
+        <div class="header-contact">
+          <div><strong>kads.digital</strong></div>
+          <div>hello@kads.digital</div>
+          <div>+1 (000) 555-0199</div>
+        </div>
+      </header>
+
+      <section class="doc-meta" aria-label="Document metadata">
+        <div>
+          <div class="meta-label">Date &amp; Reference</div>
+          <div style="font-weight: 600; color: #0F172A;">[Month DD, YYYY]</div>
+          <div style="color: #475569; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem;">REF: KADS-DOC-[YYYY]-[NNN]</div>
+        </div>
+        <div class="recipient-block">
+          <div class="meta-label">Prepared For</div>
+          <div class="recipient-name">[Client Executive / Project Lead]</div>
+          <div>[Client Organization Name]</div>
+          <div style="color: #475569;">[Business Address / Remote Dispatch]</div>
+        </div>
+      </section>
+
+      <h1 class="subject-line">
+        SUBJECT: [TECHNICAL PROPOSAL &amp; ARCHITECTURAL BRIEF]
+      </h1>
+
+      <article class="letter-body">
+        <p>Dear [Recipient Name / Partners],</p>
+        <p>We are pleased to submit this digital solution specification on behalf of KADS Digital Solutions. Our mission is to partner with founders, startups, and established enterprises to turn ideas into practical, dependable digital products.</p>
+        <p>Our work combines software engineering rigor with modern studio craft. We focus on clean system architecture, thoughtful interface design, and measurable business outcomes rather than unnecessary technical complexity.</p>
+        <p>Enclosed within this document are the proposed technical milestones, design specifications, and delivery schedule for your review.</p>
+
+        <div class="signature-block">
+          <p>Sincerely,</p>
+          <div class="sign-name">[Signatory Name]</div>
+          <div class="sign-title">[Title / Managing Partner]</div>
+          <div class="sign-org">KADS Digital Solutions</div>
+        </div>
+      </article>
+    </div>
+
+    <footer class="footer">
+      <div>KADS Digital Solutions &bull; Software Engineering &amp; Digital Studio</div>
+      <div>[Confidential Document] &bull; Page 01 of 01</div>
+    </footer>
+  </main>
+
+  <script>
+    const sheet = document.getElementById('letterSheet');
+    const btnA4 = document.getElementById('btnA4');
+    const btnLetter = document.getElementById('btnLetter');
+    const pageRule = document.getElementById('pageSizeRule');
+
+    function setPaper(format) {
+      const isLetter = format === 'letter';
+      sheet.classList.toggle('letter', isLetter);
+      btnA4.classList.toggle('active', !isLetter);
+      btnLetter.classList.toggle('active', isLetter);
+      btnA4.setAttribute('aria-pressed', String(!isLetter));
+      btnLetter.setAttribute('aria-pressed', String(isLetter));
+      pageRule.textContent = isLetter
+        ? '@page { size: letter; margin: 0.75in; }'
+        : '@page { size: A4; margin: 18mm; }';
+    }
+
+    btnA4.addEventListener('click', () => setPaper('a4'));
+    btnLetter.addEventListener('click', () => setPaper('letter'));
+  </script>
+</body>
+</html>

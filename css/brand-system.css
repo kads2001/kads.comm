@@ -1,0 +1,173 @@
+/**
+ * KADS Digital Solutions — Master Brand System & Design Tokens
+ * 
+ * Architecture: CSS Custom Properties powering both Dark (Obsidian)
+ * and Light (Crisp Technical) modes with WCAG AA/AAA compliance.
+ */
+
+:root {
+  /* ==========================================================================
+     Foundational Color Tokens
+     ========================================================================== */
+  
+  /* Primary Grounds */
+  --kads-bg-dark: #070B14;
+  --kads-bg-dark-elevated: #0B1120;
+  --kads-bg-light: #FFFFFF;
+  --kads-bg-light-elevated: #F8FAFC;
+
+  /* Surface Elevation */
+  --kads-surface-dark: #0F172A;
+  --kads-surface-dark-card: #131E36;
+  --kads-surface-light: #F1F5F9;
+  --kads-surface-light-card: #FFFFFF;
+
+  /* Borders & Dividers */
+  --kads-border-dark: rgba(255, 255, 255, 0.10);
+  --kads-border-dark-hover: rgba(6, 182, 212, 0.45);
+  --kads-border-light: rgba(15, 23, 42, 0.10);
+  --kads-border-light-hover: rgba(3, 105, 161, 0.40);
+
+  /* Primary Accent: Electric Cyber Cyan */
+  --kads-cyan: #06B6D4;
+  --kads-cyan-glow: #00F0FF;
+  --kads-cyan-hover: #0891B2;
+  --kads-cyan-accessible-light: #0369A1; /* 5.93:1 on #FFFFFF, 5.42:1 on #F1F5F9 */
+  --kads-cyan-subtle: rgba(6, 182, 212, 0.12);
+
+  /* Secondary Accent: Royal Indigo / Tech Violet */
+  --kads-indigo: #4F46E5;
+  --kads-violet: #6366F1;
+  --kads-indigo-light: #818CF8; /* 6.60:1 on #070B14, 5.56:1 on #131E36 */
+  --kads-indigo-hover: #4338CA;
+  --kads-indigo-subtle: rgba(79, 70, 229, 0.12);
+
+  /* Functional State Colors */
+  --kads-success: #10B981;
+  --kads-warning: #F59E0B;
+  --kads-error: #EF4444;
+  --kads-error-text-dark: #FCA5A5;  /* 8.3:1 on #0F172A */
+  --kads-error-text-light: #B91C1C; /* 5.7:1 on #F1F5F9 */
+
+  /* Neutral Slate Palette */
+  --kads-slate-50: #F8FAFC;
+  --kads-slate-100: #F1F5F9;
+  --kads-slate-200: #E2E8F0;
+  --kads-slate-300: #CBD5E1;
+  --kads-slate-400: #94A3B8;
+  --kads-slate-500: #64748B;
+  --kads-slate-600: #475569;
+  --kads-slate-700: #334155;
+  --kads-slate-800: #1E293B;
+  --kads-slate-900: #0F172A;
+  --kads-slate-950: #070B14;
+
+  /* ==========================================================================
+     Typography Stacks
+     ========================================================================== */
+  --kads-font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --kads-font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --kads-font-mono: 'JetBrains Mono', 'Space Mono', 'Fira Code', monospace;
+
+  /* Type Scale */
+  --kads-text-xs: 0.75rem;    /* 12px */
+  --kads-text-sm: 0.875rem;   /* 14px */
+  --kads-text-base: 1rem;     /* 16px */
+  --kads-text-lg: 1.125rem;   /* 18px */
+  --kads-text-xl: 1.25rem;    /* 20px */
+  --kads-text-2xl: 1.5rem;    /* 24px */
+  --kads-text-3xl: 2rem;      /* 32px */
+  --kads-text-4xl: 2.75rem;   /* 44px */
+  --kads-text-5xl: 4rem;      /* 64px */
+
+  /* Spacing Scale */
+  --kads-space-1: 0.25rem;    /* 4px */
+  --kads-space-2: 0.5rem;     /* 8px */
+  --kads-space-3: 0.75rem;    /* 12px */
+  --kads-space-4: 1rem;       /* 16px */
+  --kads-space-6: 1.5rem;     /* 24px */
+  --kads-space-8: 2rem;       /* 32px */
+  --kads-space-12: 3rem;      /* 48px */
+  --kads-space-16: 4rem;      /* 64px */
+
+  /* Border Radii */
+  --kads-radius-sm: 6px;
+  --kads-radius-md: 10px;
+  --kads-radius-lg: 16px;
+  --kads-radius-full: 9999px;
+
+  /* Transitions */
+  --kads-transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ==========================================================================
+   Theme Application
+   ========================================================================== */
+
+/* Default Dark Theme — All text tokens >= 6.4:1 on surfaces */
+:root, [data-theme="dark"] {
+  --color-bg: var(--kads-bg-dark);
+  --color-bg-elevated: var(--kads-bg-dark-elevated);
+  --color-surface: var(--kads-surface-dark);
+  --color-surface-card: var(--kads-surface-dark-card);
+  --color-border: var(--kads-border-dark);
+  --color-border-hover: var(--kads-border-dark-hover);
+  --color-text-primary: #F8FAFC;
+  --color-text-secondary: #CBD5E1;
+  --color-text-muted: #94A3B8;
+  --color-accent: var(--kads-cyan);
+  --color-accent-text: #22D3EE;
+  --color-accent-secondary: var(--kads-indigo-light);
+  --color-error-text: var(--kads-error-text-dark);
+  --color-accent-subtle: rgba(6, 182, 212, 0.14);
+  --color-accent-border: rgba(6, 182, 212, 0.32);
+  --color-glow: rgba(0, 240, 255, 0.12);
+  --color-focus-ring: #00F0FF;
+  color-scheme: dark;
+}
+
+/* Light Theme — All text tokens >= 5.4:1 on surfaces */
+[data-theme="light"] {
+  --color-bg: var(--kads-bg-light);
+  --color-bg-elevated: var(--kads-bg-light-elevated);
+  --color-surface: var(--kads-surface-light);
+  --color-surface-card: var(--kads-surface-light-card);
+  --color-border: var(--kads-border-light);
+  --color-border-hover: var(--kads-border-light-hover);
+  --color-text-primary: #0F172A;
+  --color-text-secondary: #334155;
+  --color-text-muted: #475569;
+  --color-accent: #0369A1;
+  --color-accent-text: #0369A1;
+  --color-accent-secondary: #4338CA;
+  --color-error-text: var(--kads-error-text-light);
+  --color-accent-subtle: rgba(3, 105, 161, 0.10);
+  --color-accent-border: rgba(3, 105, 161, 0.28);
+  --color-glow: rgba(3, 105, 161, 0.08);
+  --color-focus-ring: #0369A1;
+  color-scheme: light;
+}
+
+/* Browser Surface Cohesion */
+::selection {
+  background: var(--color-accent-subtle);
+  color: var(--color-text-primary);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --kads-transition: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+  .kads-swatch-card:hover,
+  .service-card:hover {
+    transform: none;
+  }
+}

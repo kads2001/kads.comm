@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KADS Digital Solutions â€” Digital Marketing, Product &amp; Engineering Agency</title>
+  <meta name="description" content="KADS Digital Solutions is a full-service digital marketing, web platform, custom software, automation, and brand identity agency helping ambitious businesses grow.">
+  <link rel="icon" type="image/svg+xml" href="assets/logos/favicons/favicon-32x32.svg">
+  <link rel="stylesheet" href="css/brand-system.css">
+  <link rel="stylesheet" href="css/agency.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Film grain texture overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Custom precision cursor (desktop fine pointers) -->
+  <div id="customCursor" class="custom-cursor" aria-hidden="true">
+    <span id="cursorLabelText" class="cursor-label-text"></span>
+  </div>
+
+  <!-- Architectural Preloader Curtain -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-top">
+      <div class="preloader-brand">
+        <img src="assets/logos/kads-logo-compact-dark.svg" alt="">
+      </div>
+      <span>Digital Solutions Studio</span>
+    </div>
+    <div class="preloader-bottom">
+      <div>
+        <div class="preloader-bar-wrap">
+          <div id="preloaderBar" class="preloader-bar"></div>
+        </div>
+        <span style="font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: #9BA5B6;">Loading experience</span>
+      </div>
+      <div id="preloaderCount" class="preloader-counter">00</div>
+    </div>
+  </div>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Persistent Editorial Header -->
+  <header class="site-header">
+    <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" aria-label="KADS Digital Solutions Home">
+        <img id="navLogo" src="assets/logos/kads-logo-compact-light.svg" alt="KADS">
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="work.html">Work</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="culture.html">Culture</a></li>
+          <li><a href="process.html">Process</a></li>
+          <li><a href="industries.html">Industries</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" type="button" class="theme-btn" aria-label="Switch to dark theme">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <a href="contact.html" class="btn btn-dark btn-sm header-cta magnetic">Book a Strategy Call</a>
+        <button id="mobileToggle" type="button" class="mobile-toggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Open navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <nav>
+      <a href="work.html">Selected Work <span>&rarr;</span></a>
+      <a href="services.html">Services <span>&rarr;</span></a>
+      <a href="culture.html">Culture <span>&rarr;</span></a>
+      <a href="process.html">Process <span>&rarr;</span></a>
+      <a href="industries.html">Industries <span>&rarr;</span></a>
+      <a href="brand-system.html">Brand System <span>&rarr;</span></a>
+      <a href="contact.html">Book a Strategy Call <span>&rarr;</span></a>
+    </nav>
+    <div style="font-size: 0.85rem; color: var(--ink-muted); padding-top: 24px;">
+      KADS Digital Solutions &mdash; Growth, Design &amp; Engineering Agency
+    </div>
+  </div>
+
+  <main id="main-content">
+    <div id="top"></div>
+
+    <!-- ====================================================================
+         1. Hero — Full-Bleed Background Image + Dark Overlay + Editorial Type
+         ==================================================================== -->
+    <section class="hero" data-cursor-label="Scroll">
+      <img class="hero-bg-img" src="assets/images/hero-studio.jpg" data-parallax="0.1" alt="KADS architectural digital agency workspace in morning daylight with basalt stone desk and minimalist monitor" fetchpriority="high">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-top">
+          <div class="hero-headline-col">
+            <div class="eyebrow">
+              <span class="eyebrow-rule" aria-hidden="true"></span>
+              KADS Digital Solutions &mdash; Growth, Creative &amp; Engineering
+            </div>
+            <h1 class="hero-title">
+              <span class="hero-line-mask"><span class="hero-line-inner">Digital growth built</span></span>
+              <span class="hero-line-mask"><span class="hero-line-inner">with <em>strategy, design,</em></span></span>
+              <span class="hero-line-mask"><span class="hero-line-inner">and engineering rigor.</span></span>
+            </h1>
+          </div>
+
+          <div class="hero-aside-col hero-reveal-fade">
+            <p class="hero-lead">
+              We help founders, startups, and ambitious brands turn attention into measurable growth &mdash; uniting digital marketing, SEO, custom websites, software, automation, and identity under one roof.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-dark magnetic">
+                Book a Strategy Call
+                <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+              <a href="#work" class="btn btn-outline magnetic">Explore Our Work</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media-caption hero-reveal-fade">
+          <span><strong>Strategy, creative, and code aligned.</strong> No handoff gaps between your marketing team and your developers.</span>
+          <span class="caption-meta">FULL-SERVICE DIGITAL AGENCY</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. Disciplines Marquee Strip
+         ==================================================================== -->
+    <div class="marquee-band" aria-label="Core agency disciplines">
+      <div class="marquee-track">
+        <span class="marquee-item"><img class="marquee-thumb" src="assets/images/marketing-strategy.jpg" alt="">Digital Marketing &amp; Paid Media</span>
+        <span class="marquee-item"><img class="marquee-thumb" src="assets/images/work-web-platform.jpg" alt="">Technical SEO &amp; Content</span>
+        <span class="marquee-item"><img class="marquee-thumb" src="assets/images/studio-culture.jpg" alt="">Conversion Rate Optimization</span>
+        <span class="marquee-item"><img class="marquee-thumb" src="assets/images/work-brand-identity.jpg" alt="">Brand Identity &amp; Design Systems</span>
+        <span class="marquee-item"><img class="marquee-thumb" src="assets/images/work-web-platform.jpg" alt="">Custom Web &amp; SaaS Platforms</span>
+        <span class="marquee-item"><img class="marquee-thumb" src="assets/images/work-software.jpg" alt="">Software &amp; Mobile Apps</span>
+        <span class="marquee-item"><img class="marquee-thumb" src="assets/images/work-automation.jpg" alt="">Workflow &amp; CRM Automation</span>
+        <span class="marquee-item"><img class="marquee-thumb" src="assets/images/hero-studio.jpg" alt="">Analytics &amp; Attribution</span>
+        <!-- Duplicate for seamless loop -->
+        <span class="marquee-item" aria-hidden="true"><img class="marquee-thumb" src="assets/images/marketing-strategy.jpg" alt="">Digital Marketing &amp; Paid Media</span>
+        <span class="marquee-item" aria-hidden="true"><img class="marquee-thumb" src="assets/images/work-web-platform.jpg" alt="">Technical SEO &amp; Content</span>
+        <span class="marquee-item" aria-hidden="true"><img class="marquee-thumb" src="assets/images/studio-culture.jpg" alt="">Conversion Rate Optimization</span>
+        <span class="marquee-item" aria-hidden="true"><img class="marquee-thumb" src="assets/images/work-brand-identity.jpg" alt="">Brand Identity &amp; Design Systems</span>
+        <span class="marquee-item" aria-hidden="true"><img class="marquee-thumb" src="assets/images/work-web-platform.jpg" alt="">Custom Web &amp; SaaS Platforms</span>
+        <span class="marquee-item" aria-hidden="true"><img class="marquee-thumb" src="assets/images/work-software.jpg" alt="">Software &amp; Mobile Apps</span>
+        <span class="marquee-item" aria-hidden="true"><img class="marquee-thumb" src="assets/images/work-automation.jpg" alt="">Workflow &amp; CRM Automation</span>
+        <span class="marquee-item" aria-hidden="true"><img class="marquee-thumb" src="assets/images/hero-studio.jpg" alt="">Analytics &amp; Attribution</span>
+      </div>
+    </div>
+
+    <!-- ====================================================================
+         3. Agency Positioning / Why KADS
+         ==================================================================== -->
+    <section class="section section-alt reveal">
+      <div class="container">
+        <div class="positioning-grid">
+          <p class="positioning-statement">
+            Most businesses juggle three separate vendors. <span>One agency runs ads, another designs the site, and a third struggles to automate the backend.</span> KADS unifies acquisition, conversion, and technology into a single growth system.
+          </p>
+
+          <div class="positioning-pillars">
+            <div class="pillar-item">
+              <h3>Growth Grounded in Product Truth</h3>
+              <p>Campaigns only perform when the landing experience, brand credibility, and technical speed hold up. We build the entire funnel together.</p>
+            </div>
+            <div class="pillar-item">
+              <h3>Clear Data, Honest Reporting</h3>
+              <p>Clean tracking, transparent attribution, and plain-language updates focused on qualified pipeline and real business outcomes &mdash; never vanity impressions.</p>
+            </div>
+            <div class="pillar-item">
+              <h3>Built to Scale With Your Team</h3>
+              <p>Documented design systems, maintainable codebases, and repeatable campaign frameworks that stay yours long after launch.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. Selected Work â€” Filterable Asymmetric Editorial Showcase
+         ==================================================================== -->
+    <section id="work" class="section reveal">
+      <div class="container">
+        <div class="section-header-grid">
+          <div class="section-header-main">
+            <div class="eyebrow">
+              <span class="eyebrow-rule" aria-hidden="true"></span>
+              Selected Work &amp; Blueprints
+            </div>
+            <h2 class="section-title">Systems crafted across growth, platform, and brand.</h2>
+          </div>
+          <div class="section-header-side">
+            <p class="section-desc">Explore representative engagement formats showing how KADS pairs creative clarity with dependable technical execution.</p>
+            <div class="filter-bar" role="group" aria-label="Filter projects by discipline">
+              <button type="button" class="filter-btn active" data-filter="all">All</button>
+              <button type="button" class="filter-btn" data-filter="engineering">Engineering</button>
+              <button type="button" class="filter-btn" data-filter="platforms">Platforms</button>
+              <button type="button" class="filter-btn" data-filter="brand">Brand &amp; UX</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-grid">
+          <button type="button" class="work-card featured" data-category="engineering" data-project="software" data-cursor-label="View">
+            <div class="work-media">
+              <img src="assets/images/work-software.jpg" alt="Matte-black smartphones and dark tablet displaying modular dashboard wireframes on honed slate stone" loading="lazy">
+            </div>
+            <div class="work-meta-top">
+              <span>01 &mdash; Engineering</span>
+              <span>Mobile &amp; Cloud Systems</span>
+            </div>
+            <div class="work-title">
+              <span>Mobile &amp; Operations Software</span>
+              <span class="work-title-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+            <p class="work-summary">Native and cross-platform applications backed by resilient APIs, authentication flows, and synchronized admin consoles.</p>
+          </button>
+
+          <button type="button" class="work-card narrow" data-category="platforms" data-project="platform" data-cursor-label="View">
+            <div class="work-media">
+              <img src="assets/images/work-web-platform.jpg" alt="Silver laptop on travertine table displaying clean minimalist editorial web layout beside drafting sheets" loading="lazy">
+            </div>
+            <div class="work-meta-top">
+              <span>02 &mdash; Platforms</span>
+              <span>Web, SEO &amp; SaaS</span>
+            </div>
+            <div class="work-title">
+              <span>Editorial Web Platforms</span>
+              <span class="work-title-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+            <p class="work-summary">Fast, accessible web applications, client portals, and SaaS marketing sites engineered for search visibility and conversion.</p>
+          </button>
+
+          <button type="button" class="work-card narrow" data-category="engineering" data-project="automation" data-cursor-label="View">
+            <div class="work-media">
+              <img src="assets/images/work-automation.jpg" alt="Interlocking anodized charcoal aluminum, frosted glass, and indigo prism blocks representing workflow automation" loading="lazy">
+            </div>
+            <div class="work-meta-top">
+              <span>03 &mdash; Automation</span>
+              <span>CRM &amp; Internal Tools</span>
+            </div>
+            <div class="work-title">
+              <span>Workflow Automation Engines</span>
+              <span class="work-title-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+            <p class="work-summary">Custom middleware, lead-routing pipelines, ERP connectors, and operational dashboards replacing manual work.</p>
+          </button>
+
+          <button type="button" class="work-card featured" data-category="brand" data-project="brand" data-cursor-label="View">
+            <div class="work-media">
+              <img src="assets/images/work-brand-identity.jpg" alt="Overhead flat-lay of matte obsidian business cards, embossed letterhead, journal, and metal pen on linen" loading="lazy">
+            </div>
+            <div class="work-meta-top">
+              <span>04 &mdash; Brand &amp; UX</span>
+              <span>Identity &amp; Collateral</span>
+            </div>
+            <div class="work-title">
+              <span>Brand Identity &amp; Design Systems</span>
+              <span class="work-title-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+            <p class="work-summary">Complete vector logo suites, dual-mode design tokens, campaign templates, print stationery, and executive pitch decks.</p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. Services / Capabilities Index â€” Interactive Accordion + Visual Preview
+         ==================================================================== -->
+    <section id="services" class="section section-alt reveal">
+      <div class="container">
+        <div class="section-header-grid">
+          <div class="section-header-main">
+            <div class="eyebrow">
+              <span class="eyebrow-rule" aria-hidden="true"></span>
+              Full-Service Capabilities
+            </div>
+            <h2 class="section-title">Everything a modern brand needs to attract, convert, and scale.</h2>
+          </div>
+          <div class="section-header-side">
+            <p class="section-desc">Explore our six core practice areas. Engage one discipline for a focused sprint or combine them into an integrated growth partnership.</p>
+          </div>
+        </div>
+
+        <div class="capabilities-layout">
+          <div class="capabilities-list">
+            <div class="capability-row active" data-img="assets/images/marketing-strategy.jpg" data-label="Digital Marketing & Paid Growth" data-meta="Practice 01">
+              <button type="button" class="capability-trigger" aria-expanded="true">
+                <span class="capability-num">01</span>
+                <span class="capability-name">Digital Marketing &amp; Performance</span>
+                <svg class="capability-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="capability-body">
+                <div class="capability-body-inner">
+                  <div class="capability-content">
+                    <p>Full-funnel acquisition strategies spanning paid search, paid social, retargeting, landing page testing, and clear multi-channel attribution built to convert high-intent demand.</p>
+                    <ul class="capability-tags">
+                      <li>Paid Search &amp; Social</li>
+                      <li>Campaign Creative</li>
+                      <li>CRO &amp; A/B Testing</li>
+                      <li>Analytics Setup</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="capability-row" data-img="assets/images/work-web-platform.jpg" data-label="SEO & Content Architecture" data-meta="Practice 02">
+              <button type="button" class="capability-trigger" aria-expanded="false">
+                <span class="capability-num">02</span>
+                <span class="capability-name">Technical SEO &amp; Organic Growth</span>
+                <svg class="capability-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="capability-body">
+                <div class="capability-body-inner">
+                  <div class="capability-content">
+                    <p>Structured search architecture, Core Web Vitals engineering, schema markup, keyword mapping, and editorial content frameworks that compound organic visibility over time.</p>
+                    <ul class="capability-tags">
+                      <li>Technical SEO Audits</li>
+                      <li>On-Page Architecture</li>
+                      <li>Structured Data</li>
+                      <li>Content Strategy</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="capability-row" data-img="assets/images/work-brand-identity.jpg" data-label="Brand Identity & Creative Production" data-meta="Practice 03">
+              <button type="button" class="capability-trigger" aria-expanded="false">
+                <span class="capability-num">03</span>
+                <span class="capability-name">Branding &amp; Creative Systems</span>
+                <svg class="capability-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="capability-body">
+                <div class="capability-body-inner">
+                  <div class="capability-content">
+                    <p>Distinctive visual identities engineered to stand out across digital and print: vector logomarks, typography systems, social templates, ad creative, stationery, and executive pitch decks.</p>
+                    <ul class="capability-tags">
+                      <li>Logo &amp; Identity</li>
+                      <li>Brand Guidelines</li>
+                      <li>Social &amp; Ad Creative</li>
+                      <li>Pitch Decks</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="capability-row" data-img="assets/images/work-web-platform.jpg" data-label="Website & Landing Page Systems" data-meta="Practice 04">
+              <button type="button" class="capability-trigger" aria-expanded="false">
+                <span class="capability-num">04</span>
+                <span class="capability-name">Websites, E-Commerce &amp; UI/UX</span>
+                <svg class="capability-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="capability-body">
+                <div class="capability-body-inner">
+                  <div class="capability-content">
+                    <p>High-converting marketing websites, SaaS platforms, headless CMS builds, and UX redesigns grounded in research, accessibility, and fast responsive engineering.</p>
+                    <ul class="capability-tags">
+                      <li>Custom Websites</li>
+                      <li>UI/UX Design</li>
+                      <li>Landing Pages</li>
+                      <li>WCAG Accessibility</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="capability-row" data-img="assets/images/work-software.jpg" data-label="Software & Mobile Product Engineering" data-meta="Practice 05">
+              <button type="button" class="capability-trigger" aria-expanded="false">
+                <span class="capability-num">05</span>
+                <span class="capability-name">Software &amp; Mobile App Development</span>
+                <svg class="capability-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="capability-body">
+                <div class="capability-body-inner">
+                  <div class="capability-content">
+                    <p>Production-ready mobile apps, customer portals, and scalable cloud backends built under one roof so your digital product matches the polish of your marketing.</p>
+                    <ul class="capability-tags">
+                      <li>iOS &amp; Android</li>
+                      <li>REST &amp; GraphQL APIs</li>
+                      <li>Client Portals</li>
+                      <li>Cloud Architecture</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="capability-row" data-img="assets/images/work-automation.jpg" data-label="Marketing & Business Automation" data-meta="Practice 06">
+              <button type="button" class="capability-trigger" aria-expanded="false">
+                <span class="capability-num">06</span>
+                <span class="capability-name">CRM, Lifecycle &amp; Workflow Automation</span>
+                <svg class="capability-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="capability-body">
+                <div class="capability-body-inner">
+                  <div class="capability-content">
+                    <p>Lead routing, CRM integrations, email lifecycle flows, and custom internal automation engines that turn incoming inquiries into organized revenue operations.</p>
+                    <ul class="capability-tags">
+                      <li>CRM Setup &amp; Sync</li>
+                      <li>Email &amp; Lifecycle</li>
+                      <li>Webhook Pipelines</li>
+                      <li>Internal Tools</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="capabilities-preview" aria-live="polite">
+            <div class="preview-frame">
+              <img id="capabilityPreviewImg" src="assets/images/marketing-strategy.jpg" alt="Digital Marketing & Paid Growth strategy workspace">
+            </div>
+            <div class="preview-caption">
+              <strong id="capabilityPreviewLabel">Digital Marketing &amp; Paid Growth</strong>
+              <span id="capabilityPreviewMeta" class="caption-meta">Practice 01</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. Channels & Ecosystems Matrix (Digital Marketing Agency Core)
+         ==================================================================== -->
+    <section class="section reveal">
+      <div class="container">
+        <div class="section-header-grid">
+          <div class="section-header-main">
+            <div class="eyebrow">
+              <span class="eyebrow-rule" aria-hidden="true"></span>
+              Channels &amp; Stack
+            </div>
+            <h2 class="section-title">Practical mastery across the channels that drive growth.</h2>
+          </div>
+          <div class="section-header-side">
+            <p class="section-desc">We stay tool-agnostic and select the right marketing, analytics, and engineering stack for your stage and team capability.</p>
+          </div>
+        </div>
+
+        <div class="matrix-grid">
+          <article class="matrix-cell" data-cursor-label="SEO">
+            <div class="matrix-media">
+              <img src="assets/images/work-web-platform.jpg" alt="Editorial laptop layout and architectural grid representing search and technical SEO" loading="lazy">
+              <span class="matrix-badge">01 / Acquisition</span>
+            </div>
+            <div class="matrix-body">
+              <h3>Search &amp; Technical SEO</h3>
+              <p>Intent-driven keyword systems, site speed architecture, structured data, and editorial authority built for long-term compounding traffic.</p>
+              <div class="matrix-tools">On-Page &middot; Schema &middot; Core Web Vitals &middot; Local SEO</div>
+            </div>
+          </article>
+
+          <article class="matrix-cell" data-cursor-label="Growth">
+            <div class="matrix-media">
+              <img src="assets/images/marketing-strategy.jpg" alt="Sunlit oak studio desk with analytics laptop and campaign moodboard cards for paid media" loading="lazy">
+              <span class="matrix-badge">02 / Paid Media</span>
+            </div>
+            <div class="matrix-body">
+              <h3>Paid Search &amp; Social</h3>
+              <p>Targeted campaign structure, crisp ad creative variations, dedicated landing pages, and disciplined budget allocation across key channels.</p>
+              <div class="matrix-tools">Search Ads &middot; Social Feeds &middot; Retargeting &middot; Funnels</div>
+            </div>
+          </article>
+
+          <article class="matrix-cell" data-cursor-label="Data">
+            <div class="matrix-media">
+              <img src="assets/images/hero-studio.jpg" alt="Architectural basalt studio monitor representing clean analytics and attribution architecture" loading="lazy">
+              <span class="matrix-badge">03 / Measurement</span>
+            </div>
+            <div class="matrix-body">
+              <h3>Analytics &amp; Attribution</h3>
+              <p>Clean event tracking, conversion definitions, and executive reporting dashboards so you always know which efforts produce real leads.</p>
+              <div class="matrix-tools">Event Tracking &middot; Tagging &middot; Funnel Audits &middot; BI Views</div>
+            </div>
+          </article>
+
+          <article class="matrix-cell" data-cursor-label="CRM">
+            <div class="matrix-media">
+              <img src="assets/images/work-automation.jpg" alt="Interlocking anodized metal and frosted glass prisms representing CRM and lifecycle automation" loading="lazy">
+              <span class="matrix-badge">04 / Retention</span>
+            </div>
+            <div class="matrix-body">
+              <h3>CRM &amp; Lifecycle Marketing</h3>
+              <p>Automated onboarding sequences, lead scoring, follow-up flows, and segmented email systems that keep prospects moving smoothly.</p>
+              <div class="matrix-tools">Lead Routing &middot; Email Flows &middot; CRM Sync</div>
+            </div>
+          </article>
+
+          <article class="matrix-cell" data-cursor-label="UX">
+            <div class="matrix-media">
+              <img src="assets/images/work-software.jpg" alt="Matte-black smartphones and tablet displaying modular UI wireframes for conversion design" loading="lazy">
+              <span class="matrix-badge">05 / Experience</span>
+            </div>
+            <div class="matrix-body">
+              <h3>Web &amp; Conversion Design</h3>
+              <p>Mobile-first layouts, sharp messaging hierarchy, accessible components, and friction-free inquiry or checkout paths engineered to convert.</p>
+              <div class="matrix-tools">Wireframes &middot; Design Systems &middot; A/B Tests</div>
+            </div>
+          </article>
+
+          <article class="matrix-cell" data-cursor-label="Brand">
+            <div class="matrix-media">
+              <img src="assets/images/work-brand-identity.jpg" alt="Overhead flat-lay of embossed letterhead, matte obsidian cards, and journal representing brand systems" loading="lazy">
+              <span class="matrix-badge">06 / Creative</span>
+            </div>
+            <div class="matrix-body">
+              <h3>Brand &amp; Content Systems</h3>
+              <p>Cohesive campaign art direction, social post templates, visual identity manuals, and presentation decks that keep every touchpoint unmistakable.</p>
+              <div class="matrix-tools">Identity &middot; Pitch Decks &middot; Social Kits</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         7B. Full-Bleed Parallax Showcase â€” Our Work Culture
+         ==================================================================== -->
+    <section id="culture" class="culture-parallax" data-cursor-label="Culture" aria-labelledby="cultureTitle">
+      <img class="culture-parallax-bg" src="assets/images/studio-culture.jpg" data-parallax="0.14" alt="KADS designers and engineers collaborating over UX wireframe printouts on a pale oak table in a sunlit studio" loading="lazy">
+      <div class="culture-parallax-scrim" aria-hidden="true"></div>
+      <div class="culture-parallax-content">
+        <div class="container">
+          <div class="culture-eyebrow">
+            <span class="culture-eyebrow-rule" aria-hidden="true"></span>
+            Our Work Culture
+          </div>
+          <h2 id="cultureTitle" class="culture-headline">
+            Built by curious makers who sweat the details nobody else notices.
+          </h2>
+          <div class="culture-pillars">
+            <div class="culture-pillar">
+              <span class="culture-pillar-num">01</span>
+              <h3>Direct Collaboration</h3>
+              <p>You work directly with the engineers, designers, and strategists building your product &mdash; zero layers of telephone.</p>
+            </div>
+            <div class="culture-pillar">
+              <span class="culture-pillar-num">02</span>
+              <h3>Craft Over Shortcuts</h3>
+              <p>From typography and contrast ratios to API resilience and tracking tags, every detail is tested with intention.</p>
+            </div>
+            <div class="culture-pillar">
+              <span class="culture-pillar-num">03</span>
+              <h3>Calm, Focused Sprints</h3>
+              <p>Clear milestones, honest feedback, and structured weekly momentum that respect both your team and your launch window.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         8. 4-Phase Process / Methodology (Dark Editorial Band)
+         ==================================================================== -->
+    <section id="process" class="section section-dark reveal">
+      <div class="container">
+        <div class="section-header-grid">
+          <div class="section-header-main">
+            <div class="eyebrow">
+              <span class="eyebrow-rule" aria-hidden="true"></span>
+              How We Work
+            </div>
+            <h2 class="section-title">A disciplined four-phase path from brief to growth.</h2>
+          </div>
+          <div class="section-header-side">
+            <p class="section-desc">Clear milestones, direct access to the people doing the work, and measurable checkpoints at every stage.</p>
+          </div>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-step">
+            <span class="process-index">PHASE 01</span>
+            <h3>Audit &amp; Strategy</h3>
+            <p>We review your current site, marketing channels, competitors, audience intent, and tech stack to build a prioritized roadmap.</p>
+          </article>
+
+          <article class="process-step">
+            <span class="process-index">PHASE 02</span>
+            <h3>UX &amp; Creative Architecture</h3>
+            <p>Messaging hierarchy, wireframes, campaign concepts, and visual systems are shaped together before engineering begins.</p>
+          </article>
+
+          <article class="process-step">
+            <span class="process-index">PHASE 03</span>
+            <h3>Build, Launch &amp; Automate</h3>
+            <p>Focused sprints deliver your website, software, tracking setup, ad assets, and CRM workflows with full QA and accessibility checks.</p>
+          </article>
+
+          <article class="process-step">
+            <span class="process-index">PHASE 04</span>
+            <h3>Measure &amp; Scale</h3>
+            <p>Post-launch iteration uses real conversion and search data to refine creative, remove friction, and double down on what works.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         7. Industries We Serve
+         ==================================================================== -->
+    <section id="industries" class="section section-alt reveal">
+      <div class="container">
+        <div class="section-header-grid">
+          <div class="section-header-main">
+            <div class="eyebrow">
+              <span class="eyebrow-rule" aria-hidden="true"></span>
+              Industries
+            </div>
+            <h2 class="section-title">Built for growth-focused teams across sectors.</h2>
+          </div>
+          <div class="section-header-side">
+            <p class="section-desc">Whether you are launching a digital product or modernizing an established service business, we adapt our strategy to how your buyers actually decide.</p>
+          </div>
+        </div>
+
+        <div class="industries-layout">
+          <figure class="industries-media">
+            <img src="assets/images/marketing-strategy.jpg" alt="Sunlit studio desk with analytics laptop, campaign moodboard cards, and muted cerulean color chips" loading="lazy">
+            <figcaption>Strategy boards, channel architecture, and clean measurement systems tailored to each business model.</figcaption>
+          </figure>
+
+          <div class="industries-list">
+            <div class="industry-item">
+              <h3>Startups &amp; SaaS</h3>
+              <p>Go-to-market positioning, high-converting product sites, pitch decks, and scalable web/mobile engineering.</p>
+            </div>
+            <div class="industry-item">
+              <h3>E-Commerce &amp; D2C</h3>
+              <p>Storefront UX, technical SEO, paid social creative systems, retention email flows, and checkout optimization.</p>
+            </div>
+            <div class="industry-item">
+              <h3>B2B &amp; Professional Services</h3>
+              <p>Authority-driven websites, lead qualification funnels, CRM integration, and clear executive collateral.</p>
+            </div>
+            <div class="industry-item">
+              <h3>Real Estate &amp; Architecture</h3>
+              <p>Visual-first showcase platforms, local search architecture, campaign landing pages, and inquiry automation.</p>
+            </div>
+            <div class="industry-item">
+              <h3>Healthcare &amp; Wellness</h3>
+              <p>Accessible, trust-first patient experiences, structured local SEO, and streamlined booking workflows.</p>
+            </div>
+            <div class="industry-item">
+              <h3>Education &amp; Digital Products</h3>
+              <p>Enrollment funnels, course portals, content architecture, and automated onboarding sequences.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         9. Engagement Models
+         ==================================================================== -->
+    <section id="models" class="section reveal">
+      <div class="container">
+        <div class="section-header-grid">
+          <div class="section-header-main">
+            <div class="eyebrow">
+              <span class="eyebrow-rule" aria-hidden="true"></span>
+              Engagement Models
+            </div>
+            <h2 class="section-title">Flexible ways to partner with KADS.</h2>
+          </div>
+          <div class="section-header-side">
+            <p class="section-desc">Start with a focused audit, commission an end-to-end build, or embed our team for continuous growth and iteration.</p>
+          </div>
+        </div>
+
+        <div class="models-grid">
+          <article class="model-card">
+            <span class="model-tier">01 &mdash; Diagnostic</span>
+            <h3>Strategy &amp; Audit Sprint</h3>
+            <p>Ideal before a major spend or redesign. A structured review uncovering quick wins across UX, SEO, tracking, and conversion.</p>
+            <ul class="model-list">
+              <li><span class="model-check">+</span> Technical SEO &amp; speed audit</li>
+              <li><span class="model-check">+</span> Landing page &amp; funnel UX review</li>
+              <li><span class="model-check">+</span> Analytics &amp; tracking check</li>
+              <li><span class="model-check">+</span> Prioritized 90-day action roadmap</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">Request an Audit</a>
+          </article>
+
+          <article class="model-card recommended">
+            <span class="model-tier">02 &mdash; Most Popular</span>
+            <h3>Project Build &amp; Launch</h3>
+            <p>Fixed-scope execution for a complete website, brand identity system, campaign launch, custom app, or automation engine.</p>
+            <ul class="model-list">
+              <li><span class="model-check">+</span> Discovery, messaging &amp; architecture</li>
+              <li><span class="model-check">+</span> Custom design &amp; responsive development</li>
+              <li><span class="model-check">+</span> Launch SEO, tracking &amp; CRM wiring</li>
+              <li><span class="model-check">+</span> Clean handover &amp; documentation</li>
+            </ul>
+            <a href="#contact" class="btn btn-dark">Start a Project</a>
+          </article>
+
+          <article class="model-card">
+            <span class="model-tier">03 &mdash; Continuous</span>
+            <h3>Growth &amp; Product Retainer</h3>
+            <p>Ongoing monthly partnership combining marketing execution, creative production, CRO experiments, and engineering enhancements.</p>
+            <ul class="model-list">
+              <li><span class="model-check">+</span> Active SEO &amp; paid campaign management</li>
+              <li><span class="model-check">+</span> Monthly creative &amp; landing page sprints</li>
+              <li><span class="model-check">+</span> Ongoing automation &amp; site updates</li>
+              <li><span class="model-check">+</span> Transparent reporting &amp; strategy calls</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">Discuss a Retainer</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         10. Frequently Asked Questions (FAQ)
+         ==================================================================== -->
+    <section id="faq" class="section section-alt reveal">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="faq-intro">
+            <div class="eyebrow">
+              <span class="eyebrow-rule" aria-hidden="true"></span>
+              FAQ
+            </div>
+            <h2 class="section-title" style="margin-bottom: 16px;">Common questions before we start.</h2>
+            <p class="section-desc">Direct answers on process, scope, ownership, and how we work alongside your existing team.</p>
+          </div>
+
+          <div class="faq-list">
+            <div class="faq-item open">
+              <button type="button" class="faq-trigger" aria-expanded="true">
+                <span class="faq-question">Do you handle both digital marketing and custom development?</span>
+                <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-inner">
+                  <p>Yes. That is our core advantage. Instead of handing ad campaigns to one vendor and website or software fixes to another, KADS aligns SEO, paid acquisition, UI/UX, brand design, and software engineering under one roof.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span class="faq-question">How do projects typically get started?</span>
+                <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-inner">
+                  <p>Send a short project brief using the form below. We review your goals, follow up with focused discovery questions, and propose a clear scope with milestones, deliverables, and timeline options before any commitment.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span class="faq-question">Do we own our website, code, ad accounts, and brand assets?</span>
+                <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-inner">
+                  <p>Completely. Upon completion, all final vector brand files, source code, documentation, analytics properties, and campaign accounts remain under your organization's full ownership with zero vendor lock-in.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span class="faq-question">Can you improve our existing website or work with our internal team?</span>
+                <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-inner">
+                  <p>Yes. We frequently start with a diagnostic audit of an existing site or funnel and collaborate smoothly alongside in-house developers, founders, or sales teams without disrupting ongoing operations.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span class="faq-question">How long does a typical website, brand, or campaign launch take?</span>
+                <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </button>
+              <div class="faq-answer">
+                <div class="faq-answer-inner">
+                  <p>Timeline depends on scope. Focused audit sprints and landing pages typically wrap quickly, while full custom websites, comprehensive brand systems, and software platforms follow a phased sprint schedule confirmed during discovery.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         11. Brand Identity & Collateral Archive
+         ==================================================================== -->
+    <section id="archive" class="section reveal">
+      <div class="container">
+        <div class="section-header-grid">
+          <div class="section-header-main">
+            <div class="eyebrow">
+              <span class="eyebrow-rule" aria-hidden="true"></span>
+              Identity System
+            </div>
+            <h2 class="section-title">Explore the complete KADS Brand System.</h2>
+          </div>
+          <div class="section-header-side">
+            <p class="section-desc">All 14 production branding deliverables &mdash; vector logos, guidelines, stationery, presentation deck, and merchandise specs &mdash; live in our dedicated portal.</p>
+          </div>
+        </div>
+
+        <div class="archive-grid">
+          <div class="archive-lead">
+            <div>
+              <h3>Interactive Brand Portal</h3>
+              <p>Inspect logo clear-space rules, color contrast tokens, typography specimens, dark/light lockups, and favicon suites.</p>
+            </div>
+            <div>
+              <a href="brand-system.html" class="btn btn-dark magnetic">
+                Open Brand Portal
+                <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="archive-links">
+            <a href="assets/templates/presentation-deck.html" class="archive-item">
+              <span class="archive-item-label">Deliverable 12 &mdash; Deck</span>
+              <span class="archive-item-title">Company Presentation <span>&nearr;</span></span>
+            </a>
+            <a href="assets/stationery/business-cards.html" class="archive-item">
+              <span class="archive-item-label">Deliverable 07 &mdash; Print</span>
+              <span class="archive-item-title">Business Cards <span>&nearr;</span></span>
+            </a>
+            <a href="assets/stationery/letterhead-template.html" class="archive-item">
+              <span class="archive-item-label">Deliverable 08 &mdash; Docs</span>
+              <span class="archive-item-title">Letterhead Template <span>&nearr;</span></span>
+            </a>
+            <a href="docs/brand-guidelines.md" class="archive-item">
+              <span class="archive-item-label">Deliverable 06 &mdash; Rules</span>
+              <span class="archive-item-title">Brand Guidelines <span>&nearr;</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         12. Conversion CTA & Project Inquiry Form
+         ==================================================================== -->
+    <section id="contact" class="section section-alt reveal">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="eyebrow">
+              <span class="eyebrow-rule" aria-hidden="true"></span>
+              Start a Conversation
+            </div>
+            <h2 class="section-title" style="margin-bottom: 18px;">Ready to build your next growth engine?</h2>
+            <p class="section-desc">Share a short brief about your goals, target audience, or current bottlenecks. We review every inquiry carefully and reply with clear next steps.</p>
+
+            <div class="contact-list">
+              <div class="contact-list-row">
+                <span>Engagement</span>
+                <strong>Audit, Project &amp; Retainer</strong>
+              </div>
+              <div class="contact-list-row">
+                <span>Disciplines</span>
+                <strong>Marketing, SEO, Web, Software &amp; Brand</strong>
+              </div>
+              <div class="contact-list-row">
+                <span>Partners</span>
+                <strong>Founders, Startups &amp; Enterprises</strong>
+              </div>
+            </div>
+
+            <div class="social-links-light" aria-label="Connect with KADS on social media">
+              <a class="social-link" href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="KADS on LinkedIn">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+              <a class="social-link" href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="KADS on Instagram">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </a>
+              <a class="social-link" href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="KADS on X">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+              <a class="social-link" href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="KADS on GitHub">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              </a>
+              <a class="social-link" href="https://behance.net" target="_blank" rel="noopener noreferrer" aria-label="KADS on Behance">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 7h-7v-2h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14h-8.027c.13 3.211 3.483 3.312 4.588 2.029h3.168zm-7.686-4h4.965c-.105-1.547-1.136-2.219-2.477-2.219-1.466 0-2.277.768-2.488 2.219zm-9.574 6.988h-6.466v-14.967h6.953c5.476.081 5.58 5.444 2.72 6.906 3.461 1.26 3.577 8.061-3.207 8.061zm-3.466-8.988h3.584c2.508 0 2.906-3-.312-3h-3.272v3zm3.391 3h-3.391v3.016h3.341c3.055 0 2.868-3.016.05-3.016z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap">
+            <form id="inquiryForm" novalidate>
+              <input type="hidden" id="selectedScopes" name="scopes" value="">
+
+              <div class="form-grid">
+                <div class="form-field full">
+                  <label>Areas of interest</label>
+                  <div class="scope-chips" role="group" aria-label="Select project disciplines">
+                    <button type="button" class="scope-chip" aria-pressed="false">Digital Marketing</button>
+                    <button type="button" class="scope-chip" aria-pressed="false">SEO &amp; Content</button>
+                    <button type="button" class="scope-chip" aria-pressed="false">Website &amp; UI/UX</button>
+                    <button type="button" class="scope-chip" aria-pressed="false">Brand Identity</button>
+                    <button type="button" class="scope-chip" aria-pressed="false">Software &amp; Mobile</button>
+                    <button type="button" class="scope-chip" aria-pressed="false">CRM &amp; Automation</button>
+                  </div>
+                </div>
+
+                <div id="fieldName" class="form-field">
+                  <label for="inputName">Your Name *</label>
+                  <input id="inputName" name="name" type="text" placeholder="Full name" autocomplete="name" required>
+                  <span class="form-error">Please enter your name.</span>
+                </div>
+
+                <div id="fieldEmail" class="form-field">
+                  <label for="inputEmail">Work Email *</label>
+                  <input id="inputEmail" name="email" type="email" placeholder="you@company.com" autocomplete="email" required>
+                  <span class="form-error">Please enter a valid email address.</span>
+                </div>
+
+                <div class="form-field">
+                  <label for="inputCompany">Company / Website</label>
+                  <input id="inputCompany" name="company" type="text" placeholder="Optional" autocomplete="organization">
+                </div>
+
+                <div class="form-field">
+                  <label for="inputTimeline">Estimated Timeline</label>
+                  <select id="inputTimeline" name="timeline">
+                    <option value="">Select timeframe</option>
+                    <option value="immediate">As soon as possible</option>
+                    <option value="1-3months">1 &ndash; 3 months</option>
+                    <option value="3-6months">3 &ndash; 6 months</option>
+                    <option value="exploring">Just exploring options</option>
+                  </select>
+                </div>
+
+                <div id="fieldBrief" class="form-field full">
+                  <label for="inputBrief">Project Brief *</label>
+                  <textarea id="inputBrief" name="brief" placeholder="What are you looking to grow or build, and what would a successful outcome look like?" required></textarea>
+                  <span class="form-error">Please include at least a short description (15+ characters).</span>
+                </div>
+
+                <div class="form-field full" style="margin-top: 6px;">
+                  <button type="submit" class="btn btn-dark" style="width: 100%; justify-content: center;">
+                    Send Project Brief
+                    <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                  </button>
+                </div>
+              </div>
+
+              <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       Architectural Footer
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img id="footerLogo" src="assets/logos/kads-logo-compact-dark.svg" alt="KADS Digital Solutions">
+          <p>A full-service digital marketing, creative, and engineering studio turning ambitious ideas into measurable digital growth.</p>
+
+          <div class="social-links" aria-label="KADS social media profiles">
+            <a class="social-link" href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="KADS on LinkedIn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a class="social-link" href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="KADS on Instagram">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a class="social-link" href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="KADS on X">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a class="social-link" href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="KADS on GitHub">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            </a>
+            <a class="social-link" href="https://behance.net" target="_blank" rel="noopener noreferrer" aria-label="KADS on Behance">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 7h-7v-2h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14h-8.027c.13 3.211 3.483 3.312 4.588 2.029h3.168zm-7.686-4h4.965c-.105-1.547-1.136-2.219-2.477-2.219-1.466 0-2.277.768-2.488 2.219zm-9.574 6.988h-6.466v-14.967h6.953c5.476.081 5.58 5.444 2.72 6.906 3.461 1.26 3.577 8.061-3.207 8.061zm-3.466-8.988h3.584c2.508 0 2.906-3-.312-3h-3.272v3zm3.391 3h-3.391v3.016h3.341c3.055 0 2.868-3.016.05-3.016z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Agency</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="work.html">Selected Work</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="culture.html">Work Culture</a></li>
+            <li><a href="process.html">Process</a></li>
+            <li><a href="industries.html">Industries</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="brand-system.html">Brand Portal</a></li>
+            <li><a href="docs/brand-guidelines.md">Brand Guidelines</a></li>
+            <li><a href="assets/templates/presentation-deck.html">Presentation Deck</a></li>
+            <li><a href="assets/stationery/business-cards.html">Business Cards</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col wide">
+          <h4>Core Practices</h4>
+          <ul>
+            <li><a href="services.html">Digital Marketing &amp; Paid Media</a></li>
+            <li><a href="services.html">Technical SEO &amp; Content</a></li>
+            <li><a href="services.html">Websites, E-Commerce &amp; UI/UX</a></li>
+            <li><a href="services.html">Software, Apps &amp; Automation</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 KADS Digital Solutions. All rights reserved.</span>
+        <div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
+          <span>Built with accessible web standards &amp; dual-mode parity.</span>
+          <button id="backToTop" type="button" class="back-to-top" aria-label="Scroll back to top">
+            Back to Top &uarr;
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Detail Drawer for Selected Work -->
+  <div id="drawerBackdrop" class="drawer-backdrop"></div>
+  <aside id="detailDrawer" class="detail-drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+    <div class="drawer-head">
+      <span id="drawerEyebrow" class="caption-meta" style="color: var(--ink-muted);">01 / Project</span>
+      <button id="drawerClose" type="button" class="drawer-close" aria-label="Close project details">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <img id="drawerImg" class="drawer-img" src="assets/images/work-software.jpg" alt="Project visual">
+      <h2 id="drawerTitle" class="drawer-title">Project Title</h2>
+      <p id="drawerDesc" class="drawer-desc"></p>
+      <dl class="drawer-specs">
+        <div class="drawer-spec-row">
+          <dt>Deliverables</dt>
+          <dd id="drawerDeliverables"></dd>
+        </div>
+        <div class="drawer-spec-row">
+          <dt>Approach</dt>
+          <dd id="drawerApproach"></dd>
+        </div>
+        <div class="drawer-spec-row">
+          <dt>Ideal For</dt>
+          <dd id="drawerIdeal"></dd>
+        </div>
+      </dl>
+      <div style="margin-top: 8px;">
+        <a href="#contact" class="btn btn-dark" onclick="document.getElementById('drawerClose').click();">
+          Discuss a Similar Project
+          <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <script src="js/agency.js"></script>
+</body>
+</html>
