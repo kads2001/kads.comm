@@ -4371,3 +4371,34 @@ body {
 .detail-drawer {
   border-left: 1px solid var(--rule-strong);
 }
+
+/* Light Preloader Theme (matches crisp light site palette) */
+.preloader {
+  background: #F8FAFC !important;
+  color: #090C11 !important;
+}
+.preloader-wordmark {
+  color: #090C11 !important;
+}
+.preloader-sub {
+  color: #0284C7 !important;
+}
+.preloader-tagline {
+  color: #475569 !important;
+}
+.preloader-bar-center,
+.preloader-bar-wrap {
+  background: rgba(15, 23, 42, 0.14) !important;
+}
+.preloader-bar {
+  background: #0284C7 !important;
+}
+.preloader-lockup-rule {
+  background: linear-gradient(90deg, transparent, #0284C7, #4F46E5, transparent) !important;
+}
+.pl-stroke {
+  stroke: #0284C7 !important;
+}
+.pl-s3 {
+  stroke: #4F46E5 !important;
+}
