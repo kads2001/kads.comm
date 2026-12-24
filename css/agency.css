@@ -470,16 +470,16 @@ button, input, textarea, select {
   background:
     linear-gradient(
       95deg,
-      rgba(5, 8, 13, 0.72) 0%,
-      rgba(5, 8, 13, 0.36) 44%,
-      rgba(5, 8, 13, 0.04) 76%,
-      rgba(5, 8, 13, 0.08) 100%
+      rgba(5, 8, 13, 0.62) 0%,
+      rgba(5, 8, 13, 0.28) 46%,
+      rgba(5, 8, 13, 0.02) 78%,
+      rgba(5, 8, 13, 0) 100%
     ),
     linear-gradient(
       to top,
-      rgba(5, 8, 13, 0.76) 0%,
-      rgba(5, 8, 13, 0.06) 34%,
-      rgba(5, 8, 13, 0.32) 100%
+      rgba(5, 8, 13, 0.54) 0%,
+      rgba(5, 8, 13, 0) 34%,
+      rgba(5, 8, 13, 0.26) 100%
     );
 }
 
@@ -2848,7 +2848,7 @@ section[id] {
   }
 
   .brand-mark img {
-    height: 24px;
+    height: 28px;
   }
 
   .capability-trigger {
@@ -3472,26 +3472,30 @@ body {
 }
 
 /* Syncopate Headings & UI Controls */
+.brand-mark img {
+  height: 36px;
+}
 .nav-links {
-  gap: clamp(14px, 1.8vw, 22px);
+  gap: clamp(18px, 2vw, 28px);
 }
 .nav-links a {
-  font-size: 0.68rem;
+  font-size: 0.78rem;
   letter-spacing: 0.06em;
 }
 .mobile-drawer nav a {
-  font-size: clamp(1rem, 4.2vw, 1.4rem);
+  font-size: clamp(1.05rem, 4.4vw, 1.45rem);
   letter-spacing: 0.02em;
 }
 
 .btn {
-  font-size: 0.68rem;
+  font-size: 0.76rem;
   letter-spacing: 0.06em;
-  padding: 12px 20px;
+  padding: 14px 24px;
 }
-.btn-sm {
-  font-size: 0.64rem;
-  padding: 9px 14px;
+.btn-sm,
+.header-cta {
+  font-size: 0.75rem;
+  padding: 12px 22px;
 }
 
 /* Crisp Inter Chips & Filters */
@@ -3683,6 +3687,153 @@ body {
   .form-field textarea {
     font-size: 1rem;
   }
+}
+
+/* Pure Full-Bleed Video Hero (indexv3.html) */
+.hero-v3 {
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 0;
+  margin: 0;
+  background: #06090F;
+}
+
+.hero-v3-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+}
+
+/* Subtle top edge gradient only so the transparent header stays readable */
+.hero-v3-top-scrim {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 160px;
+  pointer-events: none;
+  z-index: 1;
+  background: linear-gradient(
+    to bottom,
+    rgba(6, 9, 15, 0.56) 0%,
+    rgba(6, 9, 15, 0) 100%
+  );
+}
+
+@media (max-width: 768px) {
+  .hero-v3 {
+    min-height: 62svh;
+  }
+}
+
+/* Standalone Full-Bleed Parallax Video Section (indexv3.html) */
+.video-parallax-section {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  background: #06090F;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+.video-parallax-media {
+  position: absolute;
+  inset: -14% 0;
+  width: 100%;
+  height: 128%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+  pointer-events: none;
+  will-change: transform;
+}
+
+@media (max-width: 768px) {
+  .video-parallax-section {
+    height: clamp(240px, 46svh, 420px);
+  }
+}
+
+/* Visual Dark Brand Archive Band (separates cleanly above Contact form) */
+#archive.section {
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      110deg,
+      rgba(6, 9, 15, 0.90) 0%,
+      rgba(6, 9, 15, 0.78) 55%,
+      rgba(6, 9, 15, 0.88) 100%
+    ),
+    url('../assets/images/work-brand-identity.jpg') center / cover no-repeat;
+  color: #F5F4F0;
+  border-top: 1px solid rgba(245, 244, 240, 0.14);
+  border-bottom: 1px solid rgba(245, 244, 240, 0.14);
+}
+#archive .eyebrow {
+  color: #38BDF8;
+}
+#archive .eyebrow-rule {
+  background: #38BDF8;
+}
+#archive .section-title,
+#archive .archive-lead h3,
+#archive .archive-item-title {
+  color: #F5F4F0;
+}
+#archive .section-desc,
+#archive .archive-lead p {
+  color: rgba(245, 244, 240, 0.80);
+}
+#archive .archive-lead {
+  background: rgba(12, 16, 24, 0.78);
+  border-color: rgba(245, 244, 240, 0.16);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+#archive .archive-lead .btn-dark {
+  background: #F5F4F0;
+  color: #090C11;
+}
+#archive .archive-lead .btn-dark:hover {
+  background: #FFFFFF;
+}
+#archive .archive-links {
+  background: rgba(245, 244, 240, 0.14);
+  border-color: rgba(245, 244, 240, 0.16);
+}
+#archive .archive-item {
+  background: rgba(12, 16, 24, 0.78);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+#archive .archive-item:hover {
+  background: rgba(20, 28, 42, 0.90);
+}
+#archive .archive-item-label {
+  color: #38BDF8;
+}
+
+/* Unified Design System Radius Consistency */
+.work-media,
+.preview-frame,
+.industries-media img,
+.matrix-cell,
+.model-card,
+.archive-lead,
+.archive-links,
+.service-deep-card,
+.studio-visual {
+  border-radius: 6px;
+}
+
+.video-parallax-section-80 {
+  height: 80vh;
+  height: 80svh;
 }
 
 @media (prefers-reduced-motion: reduce) {
