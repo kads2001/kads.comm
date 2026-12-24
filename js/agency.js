@@ -556,6 +556,248 @@
   }
 
   /* ------------------------------------------------------------------------
+     9C. Global High-Craft Interactions (3D Tilt, Glare, Magnetic, Stagger)
+     ------------------------------------------------------------------------ */
+  if (!prefersReduced) {
+    // 1. Staggered Scroll-In for cards across grids
+    const staggerGroups = [
+      '.work-grid .work-card',
+      '.matrix-grid .matrix-cell',
+      '.process-grid .process-step',
+      '.models-grid .model-card',
+      '.industries-list .industry-item',
+      '.archive-links .archive-item',
+      '.service-deep-grid .service-deep-card'
+    ];
+    const staggerEls = [];
+    staggerGroups.forEach((sel) => {
+      document.querySelectorAll(sel).forEach((el, idx) => {
+        el.classList.add('fx-stagger');
+        el.style.transitionDelay = `${Math.min(idx * 70, 350)}ms`;
+        staggerEls.push(el);
+      });
+    });
+
+    if (staggerEls.length && 'IntersectionObserver' in window) {
+      const stObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('fx-in');
+              stObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
+      );
+      staggerEls.forEach((el) => stObserver.observe(el));
+    } else {
+      staggerEls.forEach((el) => el.classList.add('fx-in'));
+    }
+
+    // 2. Smooth 3D Cursor Tilt + Spotlight Glare (desktop fine pointer only)
+    if (hasFinePointer) {
+      const tiltSelectors = '.matrix-cell, .model-card, .process-step, .archive-item, .service-deep-card, .work-card';
+      document.querySelectorAll(tiltSelectors).forEach((card) => {
+        card.classList.add('fx-tilt');
+        card.addEventListener('mousemove', (e) => {
+          const r = card.getBoundingClientRect();
+          const px = (e.clientX - r.left) / r.width;
+          const py = (e.clientY - r.top) / r.height;
+          const rx = (0.5 - py) * 5.5;
+          const ry = (px - 0.5) * 6.5;
+          card.style.setProperty('--mx', `${(px * 100).toFixed(1)}%`);
+          card.style.setProperty('--my', `${(py * 100).toFixed(1)}%`);
+          card.style.transform = `perspective(900px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) translateY(-4px)`;
+        }, { passive: true });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = '';
+        });
+      });
+
+      // 3. Magnetic pull on social icons & floating back-to-top button
+      document.querySelectorAll('.social-link, #backToTop').forEach((btn) => {
+        btn.addEventListener('mousemove', (e) => {
+          const rect = btn.getBoundingClientRect();
+          const dx = (e.clientX - (rect.left + rect.width / 2)) * 0.24;
+          const dy = (e.clientY - (rect.top + rect.height / 2)) * 0.24;
+          btn.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0)`;
+        }, { passive: true });
+        btn.addEventListener('mouseleave', () => {
+          btn.style.transform = '';
+        });
+      });
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     9D. Floating Right-Side Quick Enquiry Trigger & Slide-Over Modal Drawer
+     ------------------------------------------------------------------------ */
+  (() => {
+    const dock = document.createElement('div');
+    dock.className = 'enquiry-float-dock';
+
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.id = 'floatingEnquiryBtn';
+    btn.className = 'enquiry-float-btn';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-controls', 'quickEnquiryDrawer');
+    btn.setAttribute('aria-label', 'Open quick enquiry form');
+    btn.innerHTML = '<span>Enquire Now &bull; Let\'s Talk</span>';
+
+    const waLink = document.createElement('a');
+    waLink.className = 'enquiry-wa-btn';
+    waLink.href = 'https://wa.me/?text=Hi%20KADS%20Digital%20Solutions%2C%20I%20would%20like%20to%20discuss%20a%20project.';
+    waLink.target = '_blank';
+    waLink.rel = 'noopener noreferrer';
+    waLink.setAttribute('aria-label', 'Chat with KADS on WhatsApp');
+    waLink.setAttribute('title', 'Chat on WhatsApp');
+    waLink.innerHTML = '<svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c.02 4.54-3.68 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07s.88 2.4 1.01 2.56c.12.17 1.74 2.66 4.22 3.73.59.25 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.12-.22-.18-.47-.3z"/></svg>';
+
+    dock.appendChild(btn);
+    dock.appendChild(waLink);
+
+    const backdrop = document.createElement('div');
+    backdrop.id = 'quickEnquiryBackdrop';
+    backdrop.className = 'enquiry-backdrop';
+
+    const drawer = document.createElement('aside');
+    drawer.id = 'quickEnquiryDrawer';
+    drawer.className = 'enquiry-drawer';
+    drawer.setAttribute('role', 'dialog');
+    drawer.setAttribute('aria-modal', 'true');
+    drawer.setAttribute('aria-labelledby', 'quickEnquiryTitle');
+    drawer.setAttribute('aria-hidden', 'true');
+    drawer.innerHTML = `
+      <div class="enquiry-drawer-head">
+        <div>
+          <div id="quickEnquiryTitle" class="enquiry-drawer-title">Quick Enquiry</div>
+          <span class="enquiry-drawer-sub">We reply within 24 hours with clear next steps.</span>
+        </div>
+        <button id="quickEnquiryClose" type="button" class="enquiry-drawer-close" aria-label="Close enquiry form">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <form id="quickEnquiryForm" class="enquiry-drawer-body" novalidate>
+        <div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;" aria-hidden="true">
+          <label for="eqWebsiteUrl">Leave blank</label>
+          <input id="eqWebsiteUrl" name="website_url" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="form-field">
+          <label>Interested In</label>
+          <div class="enquiry-chip-row" role="group" aria-label="Select enquiry topic">
+            <button type="button" class="enquiry-chip" aria-pressed="false">Marketing &amp; SEO</button>
+            <button type="button" class="enquiry-chip" aria-pressed="false">Website / UI</button>
+            <button type="button" class="enquiry-chip" aria-pressed="false">Software / App</button>
+            <button type="button" class="enquiry-chip" aria-pressed="false">Automation</button>
+            <button type="button" class="enquiry-chip" aria-pressed="false">Brand Identity</button>
+          </div>
+        </div>
+        <div id="eqFieldName" class="form-field">
+          <label for="eqName">Your Name *</label>
+          <input id="eqName" type="text" placeholder="Full name" autocomplete="name" required>
+          <span class="form-error">Please enter your name.</span>
+        </div>
+        <div id="eqFieldEmail" class="form-field">
+          <label for="eqEmail">Work Email *</label>
+          <input id="eqEmail" type="email" placeholder="you@company.com" autocomplete="email" required>
+          <span class="form-error">Please enter a valid email address.</span>
+        </div>
+        <div id="eqFieldMsg" class="form-field">
+          <label for="eqMsg">Project Brief *</label>
+          <textarea id="eqMsg" placeholder="Tell us briefly what you want to build or grow..." required></textarea>
+          <span class="form-error">Please add a short message (10+ characters).</span>
+        </div>
+        <button type="submit" class="btn btn-dark" style="width:100%;justify-content:center;">Send Enquiry &rarr;</button>
+        <div id="quickEnquiryStatus" class="enquiry-status" role="status" aria-live="polite"></div>
+      </form>
+    `;
+
+    document.body.appendChild(dock);
+    document.body.appendChild(backdrop);
+    document.body.appendChild(drawer);
+
+    const closeBtn = drawer.querySelector('#quickEnquiryClose');
+    const form = drawer.querySelector('#quickEnquiryForm');
+    const status = drawer.querySelector('#quickEnquiryStatus');
+    const chips = Array.from(drawer.querySelectorAll('.enquiry-chip'));
+    let prevFocus = null;
+
+    const setDrawerOpen = (open) => {
+      btn.setAttribute('aria-expanded', String(open));
+      drawer.classList.toggle('open', open);
+      backdrop.classList.toggle('open', open);
+      drawer.setAttribute('aria-hidden', String(!open));
+      document.body.style.overflow = open ? 'hidden' : '';
+      if (open) {
+        prevFocus = document.activeElement;
+        if (closeBtn) closeBtn.focus();
+      } else if (prevFocus && typeof prevFocus.focus === 'function') {
+        prevFocus.focus();
+      }
+    };
+
+    btn.addEventListener('click', () => setDrawerOpen(true));
+    if (closeBtn) closeBtn.addEventListener('click', () => setDrawerOpen(false));
+    backdrop.addEventListener('click', () => setDrawerOpen(false));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && drawer.classList.contains('open')) setDrawerOpen(false);
+    });
+
+    chips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const pressed = chip.getAttribute('aria-pressed') === 'true';
+        chip.setAttribute('aria-pressed', String(!pressed));
+      });
+    });
+
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const hp = form.querySelector('[name="website_url"]');
+        if (hp && hp.value.trim() !== '') {
+          form.reset();
+          return;
+        }
+        const nameEl = form.querySelector('#eqName');
+        const emailEl = form.querySelector('#eqEmail');
+        const msgEl = form.querySelector('#eqMsg');
+        const fName = form.querySelector('#eqFieldName');
+        const fEmail = form.querySelector('#eqFieldEmail');
+        const fMsg = form.querySelector('#eqFieldMsg');
+
+        const nameVal = (nameEl.value || '').trim();
+        const emailVal = (emailEl.value || '').trim();
+        const msgVal = (msgEl.value || '').trim();
+
+        let ok = true;
+        fName.classList.toggle('has-error', !nameVal);
+        if (!nameVal) ok = false;
+        const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal);
+        fEmail.classList.toggle('has-error', !emailOk);
+        if (!emailOk) ok = false;
+        fMsg.classList.toggle('has-error', msgVal.length < 10);
+        if (msgVal.length < 10) ok = false;
+
+        if (!ok) {
+          status.classList.remove('show');
+          return;
+        }
+
+        const picked = chips
+          .filter((c) => c.getAttribute('aria-pressed') === 'true')
+          .map((c) => c.textContent.trim());
+        const topic = picked.length ? ` (${picked.join(', ')})` : '';
+        status.textContent = `Thank you, ${nameVal}. Your enquiry${topic} has been validated locally. Connect this form to your backend endpoint when deploying.`;
+        status.classList.add('show');
+        form.reset();
+        chips.forEach((c) => c.setAttribute('aria-pressed', 'false'));
+      });
+    }
+  })();
+
+  /* ------------------------------------------------------------------------
      10. Casual Source / Inspect Deterrence & Console Silencing
          (Note: Browsers must receive HTML/CSS/JS to render pages, so this
          deters casual inspection rather than replacing server-side security.)
