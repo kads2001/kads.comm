@@ -4479,6 +4479,107 @@ body {
   }
 }
 
+/* ==========================================================================
+   Site-Wide UX, Accessibility & Responsive Ergonomics Polish
+   ========================================================================== */
+html {
+  scroll-padding-top: calc(var(--header-h) + 16px);
+  scrollbar-gutter: stable;
+}
+
+/* Crisp keyboard focus states everywhere */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Keep floating triggers out of the way when drawers are open */
+body:has(.enquiry-drawer.open) .enquiry-float-dock,
+body:has(.mobile-drawer.open) .enquiry-float-dock,
+body:has(.detail-drawer.open) .enquiry-float-dock,
+body:has(.enquiry-drawer.open) .back-to-top,
+body:has(.mobile-drawer.open) .back-to-top {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Touch-friendly target sizing on tablets & phones */
+@media (max-width: 768px) {
+  .mobile-toggle,
+  .enquiry-drawer-close,
+  .drawer-close {
+    width: 44px;
+    height: 44px;
+  }
+  .filter-btn,
+  .scope-chip,
+  .budget-chip,
+  .enquiry-chip,
+  .enquiry-budget-chip {
+    min-height: 40px;
+  }
+}
+
+/* Convert tall vertical dock into a compact horizontal bottom-left bar on phones
+   so it never overlaps #backToTop or blocks thumb scrolling */
+@media (max-width: 600px) {
+  .enquiry-float-dock {
+    top: auto;
+    right: auto;
+    left: 14px;
+    bottom: max(14px, env(safe-area-inset-bottom));
+    transform: none;
+    flex-direction: row;
+    align-items: stretch;
+    border: 1px solid rgba(56, 189, 248, 0.48);
+    border-radius: 6px;
+  }
+  .enquiry-float-btn {
+    writing-mode: horizontal-tb;
+    text-orientation: initial;
+    padding: 0 16px;
+    height: 46px;
+    font-size: 0.66rem;
+    letter-spacing: 0.1em;
+  }
+  .enquiry-wa-btn {
+    border-top: none;
+    border-left: 1px solid rgba(248, 250, 252, 0.16);
+    padding: 0 14px;
+    height: 46px;
+  }
+  .enquiry-wa-btn svg {
+    width: 22px;
+    height: 22px;
+  }
+  .site-footer .back-to-top,
+  .back-to-top {
+    right: 14px;
+    bottom: max(14px, env(safe-area-inset-bottom));
+    width: 46px;
+    height: 46px;
+  }
+  /* Generous footer bottom clearance above floating controls */
+  .site-footer {
+    padding-bottom: max(92px, calc(76px + env(safe-area-inset-bottom)));
+  }
+}
+
+/* Short laptop viewports: compact vertical dock so it never crowds #backToTop */
+@media (max-height: 640px) and (min-width: 601px) {
+  .enquiry-float-btn {
+    padding: 16px 12px;
+    font-size: 0.64rem;
+  }
+  .enquiry-wa-btn {
+    padding: 12px 10px;
+  }
+}
+
 /* Light Preloader Theme (matches crisp light site palette) */
 .preloader {
   background: #F8FAFC !important;
