@@ -19,7 +19,8 @@
     if (!navLogo) return;
     const isDark = root.getAttribute('data-theme') === 'dark';
     const isScrolled = siteHeader ? siteHeader.classList.contains('is-scrolled') : true;
-    const useDarkBgLogo = isDark || !isScrolled;
+    const isMenuOpen = siteHeader ? siteHeader.classList.contains('menu-open') : false;
+    const useDarkBgLogo = isDark || (!isScrolled && !isMenuOpen);
     navLogo.src = useDarkBgLogo
       ? 'assets/logos/kads-logo-compact-dark.svg'
       : 'assets/logos/kads-logo-compact-light.svg';
@@ -69,6 +70,8 @@
   function setMobileMenu(open) {
     if (!mobileDrawer || !mobileBtn) return;
     mobileDrawer.classList.toggle('open', open);
+    if (siteHeader) siteHeader.classList.toggle('menu-open', open);
+    updateNavLogo();
     mobileBtn.setAttribute('aria-expanded', String(open));
     mobileBtn.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
     document.body.style.overflow = open ? 'hidden' : '';
