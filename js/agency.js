@@ -509,6 +509,17 @@
 
   const backToTopBtn = document.getElementById('backToTop');
   if (backToTopBtn) {
+    backToTopBtn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>';
+    backToTopBtn.setAttribute('aria-label', 'Scroll back to top');
+    backToTopBtn.setAttribute('title', 'Back to top');
+
+    const syncBackToTop = () => {
+      const scrollTop = window.scrollY || document.documentElement.scrollTop;
+      backToTopBtn.classList.toggle('is-visible', scrollTop > 280);
+    };
+    window.addEventListener('scroll', syncBackToTop, { passive: true });
+    syncBackToTop();
+
     backToTopBtn.addEventListener('click', () => {
       window.scrollTo({ top: 0, behavior: prefersReduced ? 'auto' : 'smooth' });
     });

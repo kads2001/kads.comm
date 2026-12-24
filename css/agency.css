@@ -2522,26 +2522,43 @@ section[id] {
   background: var(--bg-elevated);
 }
 
+.site-footer .back-to-top,
 .back-to-top {
+  position: fixed;
+  right: clamp(16px, 2.8vw, 32px);
+  bottom: clamp(16px, 2.8vw, 32px);
+  z-index: 120;
+  width: 48px;
+  height: 48px;
+  padding: 0;
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--ink-secondary);
-  background: transparent;
-  border: 1px solid var(--rule-strong);
-  border-radius: 3px;
-  padding: 7px 14px;
+  justify-content: center;
+  border-radius: 50%;
+  background: #0D1117;
+  color: #F5F4F0;
+  border: 1px solid rgba(245, 244, 240, 0.24);
+  box-shadow: 0 12px 30px -10px rgba(0, 0, 0, 0.45);
   cursor: pointer;
-  transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s var(--ease-out);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(14px);
+  transition: opacity 0.28s var(--ease-out), transform 0.28s var(--ease-out), border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
+
+.site-footer .back-to-top.is-visible,
+.back-to-top.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.site-footer .back-to-top:hover,
 .back-to-top:hover {
-  border-color: var(--ink);
-  color: var(--ink);
-  transform: translateY(-2px);
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #FFFFFF;
+  transform: translateY(-3px);
 }
 
 /* ==========================================================================
