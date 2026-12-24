@@ -523,6 +523,39 @@
   }
 
   /* ------------------------------------------------------------------------
+     9B. Reliable Background Video Autoplay Safeguard
+     ------------------------------------------------------------------------ */
+  const bgVideos = Array.from(document.querySelectorAll('video[autoplay]'));
+  if (bgVideos.length) {
+    const ensurePlay = (vid) => {
+      vid.muted = true;
+      vid.defaultMuted = true;
+      vid.loop = true;
+      vid.playsInline = true;
+      const p = vid.play();
+      if (p && typeof p.catch === 'function') p.catch(() => {});
+    };
+
+    bgVideos.forEach((vid) => {
+      ensurePlay(vid);
+      vid.addEventListener('canplay', () => ensurePlay(vid), { once: true });
+      vid.addEventListener('loadeddata', () => ensurePlay(vid), { once: true });
+    });
+
+    const unlockAutoplay = () => {
+      bgVideos.forEach((vid) => {
+        if (vid.paused) ensurePlay(vid);
+      });
+    };
+    ['pointerdown', 'touchstart', 'scroll'].forEach((evt) => {
+      window.addEventListener(evt, unlockAutoplay, { once: true, passive: true });
+    });
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) unlockAutoplay();
+    });
+  }
+
+  /* ------------------------------------------------------------------------
      10. Casual Source / Inspect Deterrence & Console Silencing
          (Note: Browsers must receive HTML/CSS/JS to render pages, so this
          deters casual inspection rather than replacing server-side security.)
