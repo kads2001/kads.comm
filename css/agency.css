@@ -8,7 +8,7 @@
 
 :root {
   --font-display: 'Syncopate', sans-serif;
-  --font-body: 'Syncopate', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
 
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
@@ -95,14 +95,23 @@ html {
 body {
   background-color: var(--bg);
   color: var(--ink);
-  font-family: Syncopate, sans-serif !important;
+  font-family: var(--font-body);
   font-size: 16px;
-  line-height: 1.6;
+  line-height: 1.65;
   overflow-x: clip;
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 
-button, input, textarea, select, h1, h2, h3, h4, h5, h6, p, a, li, span, label {
+h1, h2, h3, h4, h5, h6,
+.hero-title,
+.section-title,
+.page-hero-title,
+.culture-headline,
+.cta-banner h2,
+.preloader-wordmark,
+.nav-links a,
+.mobile-drawer nav a,
+.btn {
   font-family: Syncopate, sans-serif !important;
 }
 
@@ -3450,6 +3459,230 @@ section[id] {
 .back-to-top {
   text-transform: uppercase;
   letter-spacing: 0.05em;
+}
+
+/* ==========================================================================
+   Typography Pairing: Syncopate (Headings/UI) + Inter (Body/Small Text)
+   ========================================================================== */
+body {
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.65;
+  letter-spacing: 0;
+}
+
+/* Syncopate Headings & UI Controls */
+.nav-links {
+  gap: clamp(14px, 1.8vw, 22px);
+}
+.nav-links a {
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+}
+.mobile-drawer nav a {
+  font-size: clamp(1rem, 4.2vw, 1.4rem);
+  letter-spacing: 0.02em;
+}
+
+.btn {
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  padding: 12px 20px;
+}
+.btn-sm {
+  font-size: 0.64rem;
+  padding: 9px 14px;
+}
+
+/* Crisp Inter Chips & Filters */
+.filter-btn,
+.scope-chip,
+.budget-chip {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+  padding: 8px 13px;
+}
+
+/* Hero — Prevent right-edge clipping on extended Syncopate glyphs */
+.hero-line-mask {
+  overflow-y: hidden;
+  overflow-x: visible;
+  padding: 0.04em 0.1em 0.1em 0;
+  margin-bottom: -0.06em;
+}
+.hero-v2 .hero-headline-col {
+  max-width: min(100%, 1020px);
+}
+.hero-title,
+.hero-v2 .hero-title {
+  font-size: clamp(1.32rem, 3.05vw, 2.7rem);
+  line-height: 1.22;
+  letter-spacing: 0.01em;
+  max-width: 100%;
+  text-wrap: normal;
+  word-break: normal;
+}
+.hero-lead,
+.hero-v2 .hero-lead {
+  font-family: var(--font-body);
+  font-size: clamp(0.95rem, 1.15vw, 1.05rem);
+  line-height: 1.65;
+  max-width: 54ch;
+  letter-spacing: 0;
+}
+.hero-v2-stat strong {
+  font-family: var(--font-display);
+  font-size: clamp(0.95rem, 1.6vw, 1.25rem);
+  letter-spacing: 0.01em;
+}
+.hero-v2-stat span,
+.hero-media-caption,
+.eyebrow,
+.caption-meta {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+}
+
+/* Section Headings (Syncopate) */
+.section-title,
+.page-hero-title,
+.cta-banner h2 {
+  font-size: clamp(1.25rem, 2.5vw, 2.15rem);
+  line-height: 1.24;
+  letter-spacing: 0.01em;
+  max-width: 100%;
+}
+.culture-headline {
+  font-size: clamp(1.25rem, 2.65vw, 2.3rem);
+  line-height: 1.24;
+  letter-spacing: 0.01em;
+  max-width: 30ch;
+}
+.positioning-statement {
+  font-family: var(--font-body);
+  font-size: clamp(1.25rem, 2.15vw, 1.85rem);
+  line-height: 1.42;
+  letter-spacing: -0.015em;
+}
+
+/* Readable Body Copy (Inter) */
+.section-desc,
+.page-hero-desc,
+.cta-banner p {
+  font-family: var(--font-body);
+  font-size: clamp(0.95rem, 1.1vw, 1.05rem);
+  line-height: 1.65;
+  letter-spacing: 0;
+}
+
+.work-title {
+  font-size: clamp(0.95rem, 1.4vw, 1.22rem);
+  line-height: 1.32;
+  letter-spacing: 0.01em;
+}
+.work-summary,
+.pillar-item p,
+.capability-content p,
+.culture-pillar p,
+.process-step p,
+.matrix-cell p,
+.industry-item p,
+.model-card > p,
+.model-list,
+.faq-answer p,
+.service-deep-body p,
+.archive-lead p,
+.footer-brand p {
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  line-height: 1.62;
+  letter-spacing: 0;
+}
+.capability-name {
+  font-size: clamp(0.88rem, 1.35vw, 1.12rem);
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+}
+.process-step h3,
+.matrix-cell h3,
+.industry-item h3,
+.culture-pillar h3,
+.pillar-item h3,
+.archive-item-title,
+.model-card h3,
+.service-deep-body h3 {
+  font-size: clamp(0.84rem, 1.1vw, 0.98rem);
+  line-height: 1.38;
+  letter-spacing: 0.015em;
+}
+.archive-lead h3,
+.drawer-title {
+  font-size: clamp(1rem, 1.65vw, 1.35rem);
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+}
+.faq-question {
+  font-family: var(--font-body);
+  font-size: clamp(0.98rem, 1.2vw, 1.08rem);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+.work-meta-top,
+.process-index,
+.process-meta,
+.matrix-badge,
+.matrix-tools,
+.capability-tags li,
+.model-tier,
+.footer-col h4,
+.footer-bottom {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+}
+.footer-col a {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  letter-spacing: 0;
+}
+.form-field label,
+.contact-list-row {
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  letter-spacing: 0.01em;
+}
+.form-field input,
+.form-field select,
+.form-field textarea {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  letter-spacing: 0;
+}
+.process-ghost-num {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 2.4vw, 2.25rem);
+  letter-spacing: 0;
+}
+
+@media (max-width: 600px) {
+  .hero-title,
+  .hero-v2 .hero-title {
+    font-size: clamp(1.08rem, 4.8vw, 1.55rem);
+    line-height: 1.28;
+  }
+  .section-title,
+  .page-hero-title,
+  .culture-headline {
+    font-size: clamp(1.05rem, 4.6vw, 1.45rem);
+  }
+  .form-field input,
+  .form-field select,
+  .form-field textarea {
+    font-size: 1rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
