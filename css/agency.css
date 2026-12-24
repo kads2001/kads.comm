@@ -4,9 +4,11 @@
    led storytelling. Supports Light (Gallery Stone) and Dark (Obsidian) modes.
    ========================================================================== */
 
+@import url('https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&display=swap');
+
 :root {
-  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Syncopate', sans-serif;
+  --font-body: 'Syncopate', sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
 
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
@@ -93,11 +95,15 @@ html {
 body {
   background-color: var(--bg);
   color: var(--ink);
-  font-family: var(--font-body);
+  font-family: Syncopate, sans-serif !important;
   font-size: 16px;
   line-height: 1.6;
   overflow-x: clip;
   transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+button, input, textarea, select, h1, h2, h3, h4, h5, h6, p, a, li, span, label {
+  font-family: Syncopate, sans-serif !important;
 }
 
 img {
