@@ -359,16 +359,16 @@
   if (preloader && !prefersReduced) {
     let progress = 0;
     const step = () => {
-      progress = Math.min(100, progress + (progress < 70 ? 11 : 7));
+      progress = Math.min(100, progress + (progress < 65 ? 4 : 3));
       if (preloaderCount) preloaderCount.textContent = String(progress).padStart(2, '0');
       if (preloaderBar) preloaderBar.style.width = `${progress}%`;
       if (progress < 100) {
-        window.setTimeout(step, 34);
+        window.setTimeout(step, 95);
       } else {
-        window.setTimeout(finishPreloader, 180);
+        window.setTimeout(finishPreloader, 750);
       }
     };
-    window.setTimeout(step, 60);
+    window.setTimeout(step, 180);
   } else {
     finishPreloader();
   }

@@ -1698,15 +1698,15 @@ button, input, textarea, select {
    ========================================================================== */
 .site-footer {
   border-top: 1px solid rgba(245, 244, 240, 0.14);
-  padding: 72px 0 40px;
+  padding: 116px 0 64px;
   background: #090C11;
   color: #F5F4F0;
 }
 .footer-top {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
-  gap: 32px;
-  padding-bottom: 48px;
+  gap: 40px 32px;
+  padding-bottom: 80px;
   border-bottom: 1px solid rgba(245, 244, 240, 0.14);
 }
 .footer-brand {
@@ -1756,7 +1756,7 @@ button, input, textarea, select {
   align-items: center;
   flex-wrap: wrap;
   gap: 12px;
-  padding-top: 24px;
+  padding-top: 36px;
   font-size: 0.8125rem;
   color: #9BA5B6;
 }
@@ -3286,6 +3286,140 @@ section[id] {
   .contact-v2-form-card {
     padding: 22px 18px;
   }
+}
+
+/* Preloader Center — KADS Logo & Branding Construction Animation */
+.preloader-center {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  text-align: center;
+  margin: auto 0;
+}
+
+.preloader-stage {
+  position: relative;
+  width: clamp(132px, 18vw, 176px);
+  height: clamp(132px, 18vw, 176px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preloader-grid,
+.preloader-halo {
+  display: none;
+}
+
+.preloader-kads-svg {
+  position: relative;
+  z-index: 2;
+  width: 78%;
+  height: 78%;
+  overflow: visible;
+}
+
+.pl-stroke {
+  fill: none;
+  stroke: #38BDF8;
+  stroke-width: 2;
+  stroke-dasharray: 320;
+  stroke-dashoffset: 320;
+}
+.pl-s1 { animation: pl-draw 1.05s var(--ease-out) 0.15s forwards; }
+.pl-s2 { animation: pl-draw 1.05s var(--ease-out) 0.50s forwards; stroke: #00F0FF; }
+.pl-s3 { animation: pl-draw 1.05s var(--ease-out) 0.85s forwards; stroke: #818CF8; }
+
+.pl-fill {
+  opacity: 0;
+  transform-origin: center;
+  transform: scale(0.92);
+}
+.pl-f1 { animation: pl-fill-in 0.85s var(--ease-out) 1.05s forwards; }
+.pl-f2 { animation: pl-fill-in 0.85s var(--ease-out) 1.35s forwards; }
+.pl-f3 { animation: pl-fill-in 0.85s var(--ease-out) 1.65s forwards; }
+
+.preloader-brand-lockup {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.preloader-wordmark-mask {
+  display: block;
+  overflow: hidden;
+  padding: 2px 6px;
+}
+
+.preloader-wordmark {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 5vw, 3.25rem);
+  font-weight: 800;
+  letter-spacing: 0.24em;
+  padding-left: 0.24em;
+  color: #F5F4F0;
+  line-height: 1;
+  transform: translateY(105%);
+  animation: pl-slide-up 0.95s var(--ease-out) 1.15s forwards;
+}
+
+.preloader-lockup-rule {
+  display: block;
+  width: 0;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, #38BDF8, #818CF8, transparent);
+  animation: pl-rule-expand 0.95s var(--ease-out) 1.65s forwards;
+}
+
+.preloader-sub {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  padding-left: 0.22em;
+  text-transform: uppercase;
+  color: #38BDF8;
+  opacity: 0;
+  transform: translateY(8px);
+  animation: pl-fade-up 0.8s var(--ease-out) 1.90s forwards;
+}
+
+.preloader-tagline {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(245, 244, 240, 0.56);
+  opacity: 0;
+  transform: translateY(6px);
+  animation: pl-fade-up 0.8s var(--ease-out) 2.20s forwards;
+}
+
+@keyframes pl-draw {
+  to { stroke-dashoffset: 0; }
+}
+@keyframes pl-fill-in {
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes pl-grid-in {
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes pl-halo-in {
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes pl-slide-up {
+  to { transform: translateY(0); }
+}
+@keyframes pl-rule-expand {
+  to { width: min(220px, 60vw); }
+}
+@keyframes pl-fade-up {
+  to { opacity: 1; transform: translateY(0); }
 }
 
 .site-header,
