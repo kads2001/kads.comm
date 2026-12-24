@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Exclude internal workspace & tooling directories
+Disallow: /.gemini/
+Disallow: /.impeccable/
+Disallow: /.superpowers/
+Disallow: /docs/
+Disallow: /tests/
+
+Sitemap: https://kads.comm/sitemap.xml

@@ -273,6 +273,12 @@
   if (inquiryForm) {
     inquiryForm.addEventListener('submit', (e) => {
       e.preventDefault();
+      // Honeypot bot protection — silently ignore automated submissions
+      const honeypot = inquiryForm.querySelector('[name="website_url"]');
+      if (honeypot && honeypot.value.trim() !== '') {
+        inquiryForm.reset();
+        return;
+      }
       let valid = true;
 
       const nameField = document.getElementById('fieldName');
@@ -545,4 +551,43 @@
   } else {
     revealEls.forEach((el) => el.classList.add('visible'));
   }
+
+  /* ------------------------------------------------------------------------
+     10. Casual Source / Inspect Deterrence & Console Silencing
+         (Note: Browsers must receive HTML/CSS/JS to render pages, so this
+         deters casual inspection rather than replacing server-side security.)
+     ------------------------------------------------------------------------ */
+  document.addEventListener('contextmenu', (e) => {
+    e.preventDefault();
+  });
+
+  document.addEventListener('dragstart', (e) => {
+    if (e.target && e.target.tagName === 'IMG') {
+      e.preventDefault();
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    const key = (e.key || '').toUpperCase();
+    const ctrlOrMeta = e.ctrlKey || e.metaKey;
+    const isDevTools =
+      key === 'F12' ||
+      (ctrlOrMeta && e.shiftKey && ['I', 'J', 'C', 'K'].includes(key)) ||
+      (e.metaKey && e.altKey && ['I', 'J', 'C', 'U'].includes(key)) ||
+      (ctrlOrMeta && ['U', 'S'].includes(key));
+
+    if (isDevTools) {
+      e.preventDefault();
+      e.stopPropagation();
+      return false;
+    }
+  });
+
+  try {
+    const noop = () => {};
+    ['log', 'debug', 'info', 'warn', 'table', 'trace', 'dir'].forEach((m) => {
+      if (typeof console[m] === 'function') console[m] = noop;
+    });
+    if (typeof console.clear === 'function') console.clear();
+  } catch (_) {}
 })();
