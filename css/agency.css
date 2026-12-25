@@ -4587,7 +4587,8 @@ body:has(.mobile-drawer.open) .back-to-top {
    ========================================================================== */
 .preloader,
 .grain-overlay,
-.custom-cursor {
+.custom-cursor,
+.scroll-progress {
   display: none !important;
 }
 
