@@ -4,12 +4,10 @@
    led storytelling. Supports Light (Gallery Stone) and Dark (Obsidian) modes.
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&display=swap');
-
 :root {
-  --font-display: 'Syncopate', sans-serif;
-  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  --font-display: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
@@ -112,7 +110,7 @@ h1, h2, h3, h4, h5, h6,
 .nav-links a,
 .mobile-drawer nav a,
 .btn {
-  font-family: Syncopate, sans-serif !important;
+  font-family: var(--font-display);
 }
 
 img {
@@ -3462,12 +3460,12 @@ section[id] {
 .budget-chip,
 .video-control-btn,
 .back-to-top {
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
+  text-transform: none;
+  letter-spacing: 0;
 }
 
 /* ==========================================================================
-   Typography Pairing: Syncopate (Headings/UI) + Inter (Body/Small Text)
+   Typography: Unified Simple Font (Inter) Across All Elements
    ========================================================================== */
 body {
   font-family: var(--font-body);
@@ -3476,7 +3474,7 @@ body {
   letter-spacing: 0;
 }
 
-/* Syncopate Headings & UI Controls */
+/* Headings & UI Controls */
 .brand-mark img {
   height: 36px;
 }
@@ -3484,23 +3482,23 @@ body {
   gap: clamp(18px, 2vw, 28px);
 }
 .nav-links a {
-  font-size: 0.78rem;
-  letter-spacing: 0.06em;
+  font-size: 0.84rem;
+  letter-spacing: 0.02em;
 }
 .mobile-drawer nav a {
-  font-size: clamp(1.05rem, 4.4vw, 1.45rem);
-  letter-spacing: 0.02em;
+  font-size: clamp(1.1rem, 4.4vw, 1.5rem);
+  letter-spacing: -0.01em;
 }
 
 .btn {
-  font-size: 0.76rem;
-  letter-spacing: 0.06em;
-  padding: 14px 24px;
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+  padding: 13px 24px;
 }
 .btn-sm,
 .header-cta {
-  font-size: 0.75rem;
-  padding: 12px 22px;
+  font-size: 0.8rem;
+  padding: 11px 20px;
 }
 
 /* Crisp Inter Chips & Filters */
@@ -3513,7 +3511,7 @@ body {
   padding: 8px 13px;
 }
 
-/* Hero — Prevent right-edge clipping on extended Syncopate glyphs */
+/* Hero Typography */
 .hero-line-mask {
   overflow-y: hidden;
   overflow-x: visible;
@@ -3525,9 +3523,9 @@ body {
 }
 .hero-title,
 .hero-v2 .hero-title {
-  font-size: clamp(1.32rem, 3.05vw, 2.7rem);
-  line-height: 1.22;
-  letter-spacing: 0.01em;
+  font-size: clamp(1.85rem, 3.6vw, 3.25rem);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
   max-width: 100%;
   text-wrap: normal;
   word-break: normal;
@@ -3542,31 +3540,31 @@ body {
 }
 .hero-v2-stat strong {
   font-family: var(--font-display);
-  font-size: clamp(0.95rem, 1.6vw, 1.25rem);
-  letter-spacing: 0.01em;
+  font-size: clamp(1rem, 1.6vw, 1.35rem);
+  letter-spacing: -0.01em;
 }
 .hero-v2-stat span,
 .hero-media-caption,
 .eyebrow,
 .caption-meta {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.06em;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
 }
 
-/* Section Headings (Syncopate) */
+/* Section Headings */
 .section-title,
 .page-hero-title,
 .cta-banner h2 {
-  font-size: clamp(1.25rem, 2.5vw, 2.15rem);
-  line-height: 1.24;
-  letter-spacing: 0.01em;
+  font-size: clamp(1.6rem, 2.8vw, 2.55rem);
+  line-height: 1.16;
+  letter-spacing: -0.025em;
   max-width: 100%;
 }
 .culture-headline {
-  font-size: clamp(1.25rem, 2.65vw, 2.3rem);
-  line-height: 1.24;
-  letter-spacing: 0.01em;
+  font-size: clamp(1.6rem, 3vw, 2.7rem);
+  line-height: 1.16;
+  letter-spacing: -0.025em;
   max-width: 30ch;
 }
 .positioning-statement {
@@ -4071,10 +4069,10 @@ body {
   background: transparent;
   color: #F8FAFC;
   border: none;
-  font-family: Syncopate, sans-serif !important;
-  font-size: 0.76rem;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   cursor: pointer;
   white-space: nowrap;
@@ -4168,10 +4166,10 @@ body {
 }
 
 .enquiry-drawer-title {
-  font-family: Syncopate, sans-serif !important;
-  font-size: 0.92rem;
+  font-family: var(--font-display);
+  font-size: 0.96rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.02em;
   text-transform: uppercase;
   color: #F8FAFC;
 }
@@ -4580,33 +4578,117 @@ body:has(.mobile-drawer.open) .back-to-top {
   }
 }
 
-/* Light Preloader Theme (matches crisp light site palette) */
-.preloader {
-  background: #F8FAFC !important;
-  color: #090C11 !important;
+/* ==========================================================================
+   Custom Studio Polish & Proper UX Overrides
+   - Instant first paint (no artificial preloader delay)
+   - Native OS cursor for clarity & accessibility
+   - Clean surfaces (no synthetic film grain)
+   - Natural sentence-case typography & tactile hover states
+   ========================================================================== */
+.preloader,
+.grain-overlay,
+.custom-cursor {
+  display: none !important;
 }
-.preloader-wordmark {
-  color: #090C11 !important;
+
+.site-header {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }
-.preloader-sub {
-  color: #0284C7 !important;
+
+.nav-links a {
+  font-weight: 500;
+  font-size: 0.9rem;
+  letter-spacing: -0.005em;
 }
-.preloader-tagline {
-  color: #475569 !important;
+
+.btn {
+  font-weight: 600;
+  font-size: 0.88rem;
+  letter-spacing: -0.005em;
+  text-transform: none;
+  border-radius: 8px;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.16s ease;
 }
-.preloader-bar-center,
-.preloader-bar-wrap {
-  background: rgba(15, 23, 42, 0.14) !important;
+
+.btn:hover {
+  transform: translateY(-1px);
 }
-.preloader-bar {
-  background: #0284C7 !important;
+
+.btn:active {
+  transform: translateY(0);
 }
-.preloader-lockup-rule {
-  background: linear-gradient(90deg, transparent, #0284C7, #4F46E5, transparent) !important;
+
+.eyebrow {
+  text-transform: none;
+  letter-spacing: 0.01em;
+  font-weight: 600;
+  font-size: 0.82rem;
+  color: var(--accent);
 }
-.pl-stroke {
-  stroke: #0284C7 !important;
+
+.eyebrow-rule {
+  display: none;
 }
-.pl-s3 {
-  stroke: #4F46E5 !important;
+
+.section-title,
+.page-hero-title,
+.cta-banner h2,
+.culture-headline {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+}
+
+.work-card {
+  border-radius: 12px;
+  transition: transform 0.22s ease, border-color 0.22s ease;
+}
+
+.work-card:hover {
+  transform: translateY(-3px);
+}
+
+.work-media {
+  border-radius: 10px;
+}
+
+.model-card {
+  border-radius: 12px;
+  transition: border-color 0.22s ease, transform 0.22s ease;
+}
+
+.model-card:hover {
+  transform: translateY(-3px);
+}
+
+.filter-btn,
+.scope-chip,
+.budget-chip {
+  border-radius: 999px;
+  font-weight: 500;
+  font-size: 0.84rem;
+  padding: 8px 16px;
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.enquiry-float-btn,
+.enquiry-drawer-title {
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.section-desc {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+.work-meta-top,
+.process-index,
+.model-tier,
+.archive-item-label {
+  text-transform: none;
+  letter-spacing: 0.01em;
+  font-weight: 500;
 }
