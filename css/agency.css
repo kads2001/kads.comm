@@ -3394,7 +3394,10 @@ section[id] {
   font-weight: 800;
   letter-spacing: 0.24em;
   padding-left: 0.24em;
-  color: #F5F4F0;
+  background: linear-gradient(90deg, #6D8BF2 0%, #A855F7 36%, #E855F7 56%, #3FE0F5 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
   line-height: 1;
   transform: translateY(105%);
   animation: pl-slide-up 0.95s var(--ease-out) 1.15s forwards;
