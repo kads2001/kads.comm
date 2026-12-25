@@ -1,26 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="KADS Favicon 64px">
-  <defs>
-    <linearGradient id="fav64-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00F0FF" />
-      <stop offset="100%" stop-color="#0284C7" />
-    </linearGradient>
-    <linearGradient id="fav64-accent" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#06B6D4" />
-      <stop offset="100%" stop-color="#00F0FF" />
-    </linearGradient>
-    <linearGradient id="fav64-indigo" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#818CF8" />
-      <stop offset="100%" stop-color="#4F46E5" />
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="14" fill="#070B14" />
+  <rect width="64" height="64" rx="14" fill="#0B0F1F"/>
   <g transform="translate(6, 6) scale(0.433333)">
-  <g>
-    <path d="M12 12 H36 V108 H12 Z" fill="url(#fav64-cyan)" />
-    <path d="M12 12 H22 V108 H12 Z" fill="#FFFFFF" opacity="0.22" />
-    <path d="M84 12 L108 12 L62 58 L42 58 L42 54 Z" fill="url(#fav64-accent)" />
-    <path d="M42 54 L66 54 L62 58 L42 58 Z" fill="#00F0FF" />
-    <path d="M42 62 L62 62 L108 108 L84 108 L42 66 Z" fill="url(#fav64-indigo)" />
-  </g>
+    <polygon points="70,10 100,10 64,60 40,42" fill="#4FD4F5"/>
+    <polygon points="28,60 72,30 100,10 64,60" fill="#8B5CF6"/>
+    <polygon points="70,110 100,110 64,60 40,78" fill="#5A87E8"/>
+    <polygon points="28,60 64,60 100,110 72,90" fill="#C03CE2"/>
+    <polygon points="28,60 68,42 68,78" fill="#CE55F2" opacity="0.88"/>
+    <polygon points="15,28 42,8 26,60" fill="#1E3A9A"/>
+    <polygon points="15,28 26,60 15,92" fill="#2563EB"/>
+    <polygon points="42,8 52,44 26,60" fill="#253CA4"/>
+    <polygon points="15,92 26,60 42,112" fill="#4F46E5"/>
+    <polygon points="42,112 26,60 52,76" fill="#253A9C"/>
+    <line x1="15" y1="28" x2="26" y2="60" stroke="#7CF4FF" stroke-width="1.5"/>
+    <line x1="42" y1="8" x2="26" y2="60" stroke="#90F4FF" stroke-width="1.3"/>
+    <line x1="26" y1="60" x2="42" y2="112" stroke="#90F4FF" stroke-width="1.3"/>
+    <line x1="28" y1="60" x2="96" y2="14" stroke="#E8FCFF" stroke-width="1.2" opacity="0.72"/>
+    <line x1="28" y1="60" x2="96" y2="106" stroke="#E8FCFF" stroke-width="1.2" opacity="0.72"/>
   </g>
 </svg>

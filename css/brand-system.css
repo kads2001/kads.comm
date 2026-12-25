@@ -11,36 +11,37 @@
      ========================================================================== */
   
   /* Primary Grounds */
-  --kads-bg-dark: #070B14;
-  --kads-bg-dark-elevated: #0B1120;
+  --kads-bg-dark: #070A16;
+  --kads-bg-dark-elevated: #0B1024;
   --kads-bg-light: #FFFFFF;
   --kads-bg-light-elevated: #F8FAFC;
 
   /* Surface Elevation */
-  --kads-surface-dark: #0F172A;
-  --kads-surface-dark-card: #131E36;
+  --kads-surface-dark: #0F1429;
+  --kads-surface-dark-card: #141B36;
   --kads-surface-light: #F1F5F9;
   --kads-surface-light-card: #FFFFFF;
 
   /* Borders & Dividers */
   --kads-border-dark: rgba(255, 255, 255, 0.10);
-  --kads-border-dark-hover: rgba(6, 182, 212, 0.45);
+  --kads-border-dark-hover: rgba(168, 123, 255, 0.48);
   --kads-border-light: rgba(15, 23, 42, 0.10);
-  --kads-border-light-hover: rgba(3, 105, 161, 0.40);
+  --kads-border-light-hover: rgba(59, 56, 201, 0.40);
 
-  /* Primary Accent: Electric Cyber Cyan */
-  --kads-cyan: #06B6D4;
-  --kads-cyan-glow: #00F0FF;
-  --kads-cyan-hover: #0891B2;
-  --kads-cyan-accessible-light: #0369A1; /* 5.93:1 on #FFFFFF, 5.42:1 on #F1F5F9 */
-  --kads-cyan-subtle: rgba(6, 182, 212, 0.12);
+  /* Primary Accent: Prismatic Aqua-Cyan (mapped to --kads-cyan token for compatibility) */
+  --kads-cyan: #38E4F0;
+  --kads-cyan-glow: #5CE8F5;
+  --kads-cyan-hover: #22C8D8;
+  --kads-cyan-accessible-light: #3B38C9; /* Royal violet-indigo: > 7.2:1 on #FFFFFF and #F1F5F9 */
+  --kads-cyan-subtle: rgba(56, 228, 240, 0.12);
 
-  /* Secondary Accent: Royal Indigo / Tech Violet */
-  --kads-indigo: #4F46E5;
-  --kads-violet: #6366F1;
-  --kads-indigo-light: #818CF8; /* 6.60:1 on #070B14, 5.56:1 on #131E36 */
-  --kads-indigo-hover: #4338CA;
-  --kads-indigo-subtle: rgba(79, 70, 229, 0.12);
+  /* Secondary Accent: Royal Indigo / Prismatic Violet */
+  --kads-indigo: #3B38C9;
+  --kads-violet: #8B5CF6;
+  --kads-magenta: #C84BE8;
+  --kads-indigo-light: #C09BFF; /* > 6.7:1 on #070A16 and #141B36 */
+  --kads-indigo-hover: #2E2BA8;
+  --kads-indigo-subtle: rgba(139, 92, 246, 0.14);
 
   /* Functional State Colors */
   --kads-success: #10B981;
@@ -115,18 +116,18 @@
   --color-text-primary: #F8FAFC;
   --color-text-secondary: #CBD5E1;
   --color-text-muted: #94A3B8;
-  --color-accent: var(--kads-cyan);
-  --color-accent-text: #22D3EE;
-  --color-accent-secondary: var(--kads-indigo-light);
+  --color-accent: var(--kads-violet);
+  --color-accent-text: #C09BFF;
+  --color-accent-secondary: var(--kads-cyan-glow);
   --color-error-text: var(--kads-error-text-dark);
-  --color-accent-subtle: rgba(6, 182, 212, 0.14);
-  --color-accent-border: rgba(6, 182, 212, 0.32);
-  --color-glow: rgba(0, 240, 255, 0.12);
-  --color-focus-ring: #00F0FF;
+  --color-accent-subtle: rgba(139, 92, 246, 0.16);
+  --color-accent-border: rgba(168, 123, 255, 0.36);
+  --color-glow: rgba(168, 123, 255, 0.14);
+  --color-focus-ring: #5CE8F5;
   color-scheme: dark;
 }
 
-/* Light Theme — All text tokens >= 5.4:1 on surfaces */
+/* Light Theme — All text tokens >= 6.4:1 on surfaces */
 [data-theme="light"] {
   --color-bg: var(--kads-bg-light);
   --color-bg-elevated: var(--kads-bg-light-elevated);
@@ -137,14 +138,14 @@
   --color-text-primary: #0F172A;
   --color-text-secondary: #334155;
   --color-text-muted: #475569;
-  --color-accent: #0369A1;
-  --color-accent-text: #0369A1;
-  --color-accent-secondary: #4338CA;
+  --color-accent: #3B38C9;
+  --color-accent-text: #3B38C9;
+  --color-accent-secondary: #7E22CE;
   --color-error-text: var(--kads-error-text-light);
-  --color-accent-subtle: rgba(3, 105, 161, 0.10);
-  --color-accent-border: rgba(3, 105, 161, 0.28);
-  --color-glow: rgba(3, 105, 161, 0.08);
-  --color-focus-ring: #0369A1;
+  --color-accent-subtle: rgba(59, 56, 201, 0.10);
+  --color-accent-border: rgba(59, 56, 201, 0.28);
+  --color-glow: rgba(126, 34, 206, 0.08);
+  --color-focus-ring: #3B38C9;
   color-scheme: light;
 }
 

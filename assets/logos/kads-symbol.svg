@@ -1,24 +1,81 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%" role="img" aria-label="KADS Geometric Symbol">
   <title>KADS Digital Solutions Symbol</title>
   <defs>
-    <linearGradient id="kads-sym-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00F0FF" />
-      <stop offset="100%" stop-color="#0284C7" />
+    <linearGradient id="ksym-navy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A9A"/>
+      <stop offset="55%" stop-color="#1C2E7A"/>
+      <stop offset="100%" stop-color="#16215C"/>
     </linearGradient>
-    <linearGradient id="kads-sym-accent" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#06B6D4" />
-      <stop offset="100%" stop-color="#00F0FF" />
+    <linearGradient id="ksym-spine-l" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="48%" stop-color="#2240A8"/>
+      <stop offset="100%" stop-color="#3B2B8E"/>
     </linearGradient>
-    <linearGradient id="kads-sym-indigo" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#818CF8" />
-      <stop offset="100%" stop-color="#4F46E5" />
+    <linearGradient id="ksym-spine-bl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7E3AF2"/>
+      <stop offset="45%" stop-color="#3B38B8"/>
+      <stop offset="100%" stop-color="#1E2C7E"/>
+    </linearGradient>
+    <linearGradient id="ksym-upper-wing" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C4DFF" stop-opacity="0.92"/>
+      <stop offset="50%" stop-color="#5B86E5" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#38E4F0"/>
+    </linearGradient>
+    <linearGradient id="ksym-upper-tip" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60B8F5"/>
+      <stop offset="100%" stop-color="#3BE8E8"/>
+    </linearGradient>
+    <linearGradient id="ksym-core-u" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#D946EF"/>
+      <stop offset="52%" stop-color="#7E57E8"/>
+      <stop offset="100%" stop-color="#5E7BE8"/>
+    </linearGradient>
+    <linearGradient id="ksym-core-l" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#C026D3"/>
+      <stop offset="48%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="ksym-lower-wing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9B6EF5" stop-opacity="0.94"/>
+      <stop offset="55%" stop-color="#5A87E8" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#34E5E5"/>
+    </linearGradient>
+    <linearGradient id="ksym-lower-tip" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#559CF2"/>
+      <stop offset="100%" stop-color="#38F0EC"/>
     </linearGradient>
   </defs>
   <g>
-    <path d="M12 12 H36 V108 H12 Z" fill="url(#kads-sym-cyan)" />
-    <path d="M12 12 H22 V108 H12 Z" fill="#FFFFFF" opacity="0.22" />
-    <path d="M84 12 L108 12 L62 58 L42 58 L42 54 Z" fill="url(#kads-sym-accent)" />
-    <path d="M42 54 L66 54 L62 58 L42 58 Z" fill="#00F0FF" />
-    <path d="M42 62 L62 62 L108 108 L84 108 L42 66 Z" fill="url(#kads-sym-indigo)" />
+    <!-- Right Upper Translucent Crystal Wing -->
+    <polygon points="70,10 100,10 64,60 40,42" fill="url(#ksym-upper-wing)"/>
+    <polygon points="70,10 100,10 72,30" fill="url(#ksym-upper-tip)" opacity="0.9"/>
+    <polygon points="28,60 72,30 100,10 64,60" fill="url(#ksym-core-u)" opacity="0.88"/>
+    <!-- Right Lower Translucent Crystal Wing -->
+    <polygon points="70,110 100,110 64,60 40,78" fill="url(#ksym-lower-wing)"/>
+    <polygon points="70,110 100,110 72,90" fill="url(#ksym-lower-tip)" opacity="0.9"/>
+    <polygon points="28,60 64,60 100,110 72,90" fill="url(#ksym-core-l)" opacity="0.88"/>
+    <!-- Magenta-Violet Center Prism Convergence -->
+    <polygon points="28,60 68,42 68,60" fill="#B845E8" opacity="0.88"/>
+    <polygon points="28,60 68,60 68,78" fill="#A83EE0" opacity="0.90"/>
+    <!-- Left Bevelled Crystal Pillar -->
+    <polygon points="15,28 42,8 26,60" fill="url(#ksym-navy)"/>
+    <polygon points="15,28 26,60 15,92" fill="url(#ksym-spine-l)"/>
+    <polygon points="42,8 52,44 26,60" fill="#1D2F82"/>
+    <polygon points="42,8 26,60 48,48" fill="#2A4BB8" opacity="0.72"/>
+    <polygon points="15,92 26,60 42,112" fill="url(#ksym-spine-bl)"/>
+    <polygon points="42,112 26,60 52,76" fill="#1B2A75"/>
+    <polygon points="26,60 50,45 50,75" fill="#2C3592" opacity="0.82"/>
+    <polygon points="28,60 52,48 52,72" fill="#C03CE2" opacity="0.62"/>
+    <!-- Prismatic Refraction Highlight Edges -->
+    <g stroke-linecap="round" fill="none">
+      <line x1="15" y1="28" x2="26" y2="60" stroke="#5CEBFF" stroke-width="1.3" opacity="0.9"/>
+      <line x1="42" y1="8" x2="26" y2="60" stroke="#7CEEFF" stroke-width="1.15" opacity="0.85"/>
+      <line x1="26" y1="60" x2="15" y2="92" stroke="#5CEBFF" stroke-width="1.1" opacity="0.75"/>
+      <line x1="26" y1="60" x2="42" y2="112" stroke="#7CEEFF" stroke-width="1.2" opacity="0.8"/>
+      <line x1="28" y1="60" x2="96" y2="14" stroke="#E0F9FF" stroke-width="1.25" opacity="0.72"/>
+      <line x1="28" y1="60" x2="96" y2="106" stroke="#E0F9FF" stroke-width="1.25" opacity="0.72"/>
+      <line x1="64" y1="60" x2="100" y2="10" stroke="#8CF2FF" stroke-width="0.9" opacity="0.55"/>
+      <line x1="64" y1="60" x2="100" y2="110" stroke="#8CF2FF" stroke-width="0.9" opacity="0.55"/>
+    </g>
   </g>
 </svg>
